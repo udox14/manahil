@@ -1,20 +1,20 @@
 # PROGRES Syarah *Manahil al-'Irfan*
 
 <!-- OTOMATIS:MULAI -->
-_Diperbarui build.py, 2026-12-04 16:34 WIB_
+_Diperbarui build.py, 2026-12-04 17:47 WIB_
 
-- Unit berterjemah: **25 / 213** · bersyarah: **25**
-- Hasyiyah az-Zarqani: 99 · takhrij riwayat tercatat: 55
-- File syarah unit per mabhats: M00: 2, M01: 5, M02: 3, M03: 13, M05: 1, M14: 1
+- Unit berterjemah: **54 / 494** · bersyarah: **54**
+- Hasyiyah az-Zarqani: 99 · takhrij riwayat tercatat: 65
+- File syarah unit per mabhats: M00: 5, M01: 10, M02: 5, M03: 29, M05: 3, M14: 2
 <!-- OTOMATIS:SELESAI -->
 
 ## Langkah berikutnya
 
 1. **Tahap 0 selesai** (`PANDUAN.md` dikunci v1.0, `syarah/buku.json` tuntas, perbaikan baris ayat `<p class="ayb">` & daftar isi tunggal di `template.html`/`style.css`, kalibrasi `cek_mutu.py`).
-2. **Tahap 1 selesai (2026-12-04):** Jilid 1 — Mabhats 0, 1, 2, dan 3 (23 bahasan + 4 `mabhats.json`) seluruhnya lulus `cek_mutu.py N --lengkap` (`TOTAL ISSUES: 0`) dan `build.py 0 1 2 3` (`dist/Manahil-01-Juz-1.html`, 2,56 MB).
-3. **Tahap 2 (berikutnya, pakai subagents paralel):** Jilid 1 — Mabhats 4, 5, dan 6 (sisa 23 bahasan: M04 3 bahasan, M05 7 bahasan selain `05-002`, M06 13 bahasan + 3 `mabhats.json`).
-4. **Tahap 3–4 (Jilid 1):** M07–M08 (35 bahasan), M09–M11 (29 bahasan).
-5. **Tahap 5–8 (Jilid 2):** M12 (23 bahasan), M13–M14 (sisa 35 bahasan), M15–M16 (15 bahasan), M17 (28 bahasan) + audit akhir 2 jilid.
+2. **Tahap 1 selesai & dipecah ulang lebih ringkas (2026-12-04):** Atas persetujuan Udox, ukuran unit di `sumber/parse.py` diperkecil (`TARGET=2200, MAXC=3600, MINTAIL=800`, total seluruh kitab kini **494 bahasan**, rata-rata 2.542 huruf / ±1,5–2 hlm cetak) agar tiap halaman nyaman dibaca tanpa menurunkan kualitas. Seluruh **49 bahasan M00–M03** (M00: 5, M01: 10, M02: 5, M03: 29 + 4 `mabhats.json`) beserta sampel M05 (`05-003`..`05-005`) dan M14 (`14-012`..`14-013`) — total **54 bahasan** — lulus `cek_mutu.py --lengkap` (`TOTAL ISSUES: 0`) dan `build.py` (`Manahil-01-Juz-1.html` 2,71 MB · `Manahil-02-Juz-2.html` 1,36 MB).
+3. **Tahap 2 (berikutnya, pakai subagents paralel):** Jilid 1 — Mabhats 4 dan 5 (M04: 8 bahasan `04-001`..`04-008`, M05: 14 bahasan tersisa selain `05-003`..`05-005` + 2 `mabhats.json` = 22 bahasan).
+4. **Tahap berikutnya (Jilid 1):** M06 (29), M07 (26), M08 (53), M09–M10 (35), M11 (31).
+5. **Jilid 2:** M12 (52), M13 (36), M14 (sisa 51), M15–M16 (35), M17 (70) + audit akhir 2 jilid.
 
 ## Keputusan yang sudah diambil
 
@@ -23,9 +23,9 @@ _Diperbarui build.py, 2026-12-04 16:34 WIB_
 - 2026-12-04: Pipeline mengikuti Ihya (kerangka → `ambil.py` → syarah per file → `cek_mutu.py` → `build.py`), disesuaikan: jenis ta'rif/khilaf/tarikh/syubhat/bayan; komponen wajib qayd/tarjih/syubhat/qiyas/naskh; pembanding al-Itqan & al-Burhan (OpenITI); ayat rasm Utsmani tervalidasi; popup hasyiyah & tokoh; latihan soal per mabhats.
 - 2026-12-04: **SVG harus kreatif, jangan flowchart melulu** (permintaan Udox): katalog `data-bentuk`, larangan kotak monoton, `alur` ≤ 20% per mabhats, bentuk tidak boleh berturut-turut sama.
 - 2026-12-04: Tema **Nila Azhar + Tembaga**; 2 jilid HTML mengikuti 2 juz.
-- 2026-12-04: Pada sampel `05-002`, `jn` ditetapkan `bayan` (menaikkan dari tebakan `tarikh`) karena isinya menguraikan 7 faedah dan kaidah penerapan asbabun nuzul. Pada `14-005`, Syubhat Ketiga (yang di matan terdiri dari dua cabang besar: hukum *muthlaq* dan tiga kemustahilan hukum berteks abadi) dipecah menjadi dua kartu `.syubhat` agar terstruktur rapi sekaligus memenuhi 4 kartu `.syubhat`.
-- 2026-12-04: **Tahap 0 dikunci (v1.0)** atas persetujuan Udox: (a) kutipan ayat panjang (≥ 5 kata Arab) di penjelasan wajib baris tersendiri `<p class="ayb">` (ditegakkan di `cek_mutu.py` `[AYAT INLINE]`, `PANDUAN.md`, dan `AGENTS.md`); (b) sub daftar isi yang hanya memuat 1 bahasan tampil langsung tanpa sub-grup lipat (`template.html` + `style.css`); (c) regex `nsy` di `cek_mutu.py` tidak lagi menghitung judul pengantar jamak `شبهات` ketika sudah ada sub-judul syubhat bernomor; (d) `syarah/buku.json` selesai (`TOTAL ISSUES: 0`); (e) produksi penuh Tahap 1–8 memakai subagents paralel.
-- 2026-12-04: **Tahap 1 (M00–M03) tuntas**: menaikkan jenis `01-003` ke `ta'rif` (bedah definisi ushuliyyin & nama diri) serta `03-010`, `03-011`, `03-012` ke `syubhat` (memuat syubhat bernomor 1–9). Dua tokoh bernama as-Sakhawi dibedakan tegas kuncinya di `syarah/tokoh.json`: `as-Sakhawi` (Syamsuddin, w. 902 H, ahli hadits) dan `'Alamuddin as-Sakhawi` (w. 643 H, ahli qira'at & 'ulumul Qur'an). Catatan kritis sains usang era 1940-an (akal batin, spiritisme, hipnosis magnetis) di `03-008` telah ditulis adil dan ilmiah sesuai PANDUAN §11.
+- 2026-12-04: Pada sampel `05-002` (kini `05-003`..`05-005`), `jn` ditetapkan `bayan` karena isinya menguraikan 7 faedah dan kaidah penerapan asbabun nuzul. Pada sampel `14-005` (kini `14-012`..`14-013`), Syubhat Ketiga dipecah menjadi dua kartu `.syubhat` agar terstruktur rapi.
+- 2026-12-04: **Tahap 0 dikunci (v1.0)** atas persetujuan Udox: (a) kutipan ayat panjang (≥ 5 kata Arab) di penjelasan wajib baris tersendiri `<p class="ayb">`; (b) sub daftar isi yang hanya memuat 1 bahasan tampil langsung tanpa sub-grup lipat; (c) regex `nsy` di `cek_mutu.py` tidak menghitung judul pengantar jamak `شبهات` ketika sudah ada sub-judul syubhat bernomor; (d) `syarah/buku.json` selesai (`TOTAL ISSUES: 0`); (e) produksi penuh memakai subagents paralel.
+- 2026-12-04: **Pemecahan halaman lebih ringkas (disetujui Udox):** `sumber/parse.py` diubah dari `(5000, 9000, 1500)` menjadi `(2200, 3600, 800)` (494 unit total, rata-rata 2.542 huruf Arab). Untuk menjaga halaman tetap nyaman dibaca tanpa menurunkan kualitas, target prosa `ex` per bahasan dijaga padat dan tajam di kisaran **3.500–6.000 huruf** (tetap jauh di atas ambang `cek_mutu.py`, lengkap perbandingan al-Itqan/al-Burhan, ayat rasm Utsmani `<p class="ayb">`, SVG kreatif beragam, `kr`, `is`, dan `nt`). Dua tokoh bernama as-Sakhawi dibedakan tegas kuncinya di `syarah/tokoh.json`: `as-Sakhawi` (Syamsuddin, w. 902 H) dan `'Alamuddin as-Sakhawi` (w. 643 H). Catatan kritis sains usang era 1940-an (akal batin, spiritisme, hipnosis magnetis) tersebar adil dan ilmiah di `03-016`..`03-019`.
 
 ## Istilah baku
 

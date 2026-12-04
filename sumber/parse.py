@@ -12,7 +12,7 @@ Langkah:
   3. Paragraf yang terpotong pergantian halaman disambung lagi.
   4. Judul: label daftar isi Syamilah (pola "judul / ... / judul") dibuang; sub-judul dideteksi heuristik
      lalu dikoreksi dengan koreksi.json. Sub-judul tampil di matan sebagai <p class="sh">.
-  5. Unit: gabungan sub-bagian sampai ±5.000 huruf (maks ±9.000); bagian yang sangat panjang dipecah di batas paragraf.
+  5. Unit: gabungan sub-bagian sampai ±2.200 huruf (maks ±3.600); bagian yang sangat panjang dipecah di batas paragraf.
 
 koreksi.json:
   {"bukan_judul": ["teks baris persis", ...],      -> baris yang keliru dianggap sub-judul
@@ -29,7 +29,7 @@ KOR = os.path.join(HERE, 'koreksi.json')
 OUT = os.path.join(ROOT, 'data.json')
 REP = os.path.join(HERE, 'laporan-parse.txt')
 
-TARGET, MAXC, MINTAIL = 5000, 9000, 1500
+TARGET, MAXC, MINTAIL = 2200, 3600, 800
 PG = re.compile(r'^\((\d)/(\d+)\)$')
 ORD = ['الحادي عشر', 'الثاني عشر', 'الثالث عشر', 'الرابع عشر', 'الخامس عشر', 'السادس عشر', 'السابع عشر',
        'الأول', 'الثاني', 'الثالث', 'الرابع', 'الخامس', 'السادس', 'السابع', 'الثامن', 'التاسع', 'العاشر']
