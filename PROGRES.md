@@ -1,11 +1,11 @@
 # PROGRES Syarah *Manahil al-'Irfan*
 
 <!-- OTOMATIS:MULAI -->
-_Diperbarui build.py, 2026-12-04 22:27 WIB_
+_Diperbarui build.py, 2026-12-05 02:22 WIB_
 
-- Unit berterjemah: **184 / 494** · bersyarah: **184**
-- Hasyiyah az-Zarqani: 99 · takhrij riwayat tercatat: 393
-- File syarah unit per mabhats: M00: 5, M01: 10, M02: 5, M03: 29, M04: 8, M05: 17, M06: 29, M07: 26, M08: 53, M14: 2
+- Unit berterjemah: **203 / 494** · bersyarah: **203**
+- Hasyiyah az-Zarqani: 99 · takhrij riwayat tercatat: 411
+- File syarah unit per mabhats: M00: 5, M01: 10, M02: 5, M03: 29, M04: 8, M05: 17, M06: 29, M07: 26, M08: 53, M14: 2, M15: 19
 <!-- OTOMATIS:SELESAI -->
 
 ## Langkah berikutnya
