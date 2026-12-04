@@ -211,12 +211,15 @@ const part=(cls,label,html,hid)=>`<section class="part ${cls}"><h2 class="part-h
 const pr=(cls,lab,v)=>v?part(cls,lab,`<div class="prose">${v}</div>`):'';
 const clock='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>';
 const djBadge=(d)=>`<span class="dj dj-${d==='mqt'?'mq':d}">${esc(DJ[d]||d)}</span>`;
-const fnDlg=$('fnDlg');
-if(fnDlg&&!('closedBy' in HTMLDialogElement.prototype)){
+const fnDlg=$('fnDlg'),tkDlg=$('tkDlg');
+if(!('closedBy' in HTMLDialogElement.prototype)){
   const outside=(e,d)=>{const r=d.getBoundingClientRect();return e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom;};
-  let pressedOut=false;
-  fnDlg.addEventListener('pointerdown',e=>{pressedOut=outside(e,fnDlg);});
-  fnDlg.addEventListener('pointerup',e=>{if(pressedOut&&outside(e,fnDlg))fnDlg.close();});
+  [fnDlg,tkDlg].forEach(dlg=>{
+    if(!dlg)return;
+    let pressedOut=false;
+    dlg.addEventListener('pointerdown',e=>{pressedOut=outside(e,dlg);});
+    dlg.addEventListener('pointerup',e=>{if(pressedOut&&outside(e,dlg))dlg.close();});
+  });
 }
 function openFn(num){
   const n=curFnMap[String(num)];if(!n||!fnDlg)return;
@@ -225,7 +228,6 @@ function openFn(num){
   $('fnDlgAr').textContent=n.h;
   fnDlg.showModal();
 }
-const tkDlg=$('tkDlg');
 function openTk(key){const t=TOKOH[key];if(!t||!tkDlg)return;$('tkDlgTitle').textContent=key;$('tkDlgW').textContent=t.w||'';$('tkDlgAr').textContent=t.ar||'';$('tkDlgK').innerHTML=t.ket||'';tkDlg.showModal();}
 function splitParas(html){
   const m=String(html||'').match(/<p\b[^>]*>[\s\S]*?<\/p>/gi);

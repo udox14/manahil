@@ -1,7 +1,7 @@
 # PROGRES Syarah *Manahil al-'Irfan*
 
 <!-- OTOMATIS:MULAI -->
-_Diperbarui build.py, 2026-12-05 05:51 WIB_
+_Diperbarui build.py, 2026-12-05 06:08 WIB_
 
 - Unit berterjemah: **494 / 494** · bersyarah: **494**
 - Hasyiyah az-Zarqani: 99 · takhrij riwayat tercatat: 898
@@ -21,7 +21,8 @@ _Diperbarui build.py, 2026-12-05 05:51 WIB_
    - Seluruh branch (`tahap-6-8`, `tahap-9-10`, `tahap-11-12`) digabungkan ke `main` tanpa konflik: **494 / 494 bahasan + 18 `mabhats.json` + `buku.json`**.
    - `syarah/tokoh.json` digabungkan, diaudit duplikasi & tokoh senama, dan diurutkan alfabetis → **755 tokoh unik** (100% terpakai, 0 yatim, 0 duplikat).
    - Audit penuh seluruh kitab (`cek_mutu.py 0..17 --lengkap` & `cek_mutu.py buku`): **semuanya `TOTAL ISSUES: 0`**, **507 visual SVG** across **20 bentuk katalog** (**0% `alur`**), **898 takhrij riwayat**, **972 kutipan al-Itqan & al-Burhan**.
-   - `python3 build.py` penuh: **0 GALAT** · `dist/Manahil-01-Juz-1.html` (**8,46 MB**, M00–M11, 250 bahasan) & `dist/Manahil-02-Juz-2.html` (**8,17 MB**, M12–M17, 244 bahasan), keduanya nyaman di bawah batas 10 MB.
+   - `python3 build.py` penuh: **0 GALAT** · `dist/Manahil-01-Juz-1.html` (**8,69 MB**, M00–M11, 250 bahasan, 525 tokoh tertanam) & `dist/Manahil-02-Juz-2.html` (**8,38 MB**, M12–M17, 244 bahasan, 466 tokoh tertanam), keduanya nyaman di bawah batas 10 MB.
+   - **Perbaikan bug popup tokoh (`build.py` & `template.html`):** regex lama `data-t="([^"]+)"` pada string JSON (`js(sub)`) gagal menangkap kutip ter-escape `\"`, sehingga `TOKOH` sempat kosong `{}`. Diperbaiki lewat `collect_tokoh()` yang menelusuri objek Python langsung + fallback klik luar modal untuk `tkDlg`.
 
 ## Keputusan yang sudah diambil
 

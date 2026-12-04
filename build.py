@@ -125,10 +125,21 @@ def slim(m):
     return m
 
 
+def collect_tokoh(o, out):
+    if isinstance(o, str):
+        out.update(re.findall(r'data-t="([^"]+)"', o))
+    elif isinstance(o, list):
+        for x in o: collect_tokoh(x, out)
+    elif isinstance(o, dict):
+        for v in o.values(): collect_tokoh(v, out)
+
+
 def render(J, sub, BK, TK, title):
     tpl = open(P('template.html'), encoding='utf-8').read()
     style = open(P('style.css'), encoding='utf-8').read()
-    used = set(re.findall(r'data-t="([^"]+)"', js(sub) + js(BK)))
+    used = set()
+    collect_tokoh(sub, used)
+    collect_tokoh(BK, used)
     out = (tpl.replace('{{STYLE}}', style).replace('{{JUZ}}', js(J['JUZ'])).replace('{{MABHATS}}', js([slim(m) for m in sub]))
            .replace('{{BUKU}}', js(BK)).replace('{{TOKOH}}', js({k: v for k, v in TK.items() if k in used})))
     out = out.replace("<title>Manahil al-'Irfan</title>", "<title>Manahil al-'Irfan · %s</title>" % title, 1)
