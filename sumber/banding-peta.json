@@ -1,0 +1,305 @@
+{
+ "00": {
+  "itqan": [],
+  "burhan": [],
+  "ket": "Muqaddimah: tidak ada padanan"
+ },
+ "01": {
+  "itqan": [
+   {
+    "naw": "muq",
+    "baris": 177
+   },
+   {
+    "naw": 17,
+    "baris": 3134
+   }
+  ],
+  "burhan": [
+   {
+    "naw": "muq",
+    "baris": 312
+   },
+   {
+    "naw": 15,
+    "baris": 4743
+   }
+  ]
+ },
+ "02": {
+  "itqan": [
+   {
+    "naw": "muq",
+    "baris": 177
+   }
+  ],
+  "burhan": [
+   {
+    "naw": "muq",
+    "baris": 312
+   }
+  ]
+ },
+ "03": {
+  "itqan": [
+   {
+    "naw": 16,
+    "baris": 2513
+   },
+   {
+    "naw": 13,
+    "baris": 2347
+   }
+  ],
+  "burhan": [
+   {
+    "naw": 12,
+    "baris": 3863
+   }
+  ]
+ },
+ "04": {
+  "itqan": [
+   {
+    "naw": 7,
+    "baris": 1528
+   },
+   {
+    "naw": 8,
+    "baris": 1739
+   }
+  ],
+  "burhan": [
+   {
+    "naw": 10,
+    "baris": 3481
+   }
+  ]
+ },
+ "05": {
+  "itqan": [
+   {
+    "naw": 9,
+    "baris": 1847
+   }
+  ],
+  "burhan": [
+   {
+    "naw": 1,
+    "baris": 616
+   }
+  ]
+ },
+ "06": {
+  "itqan": [
+   {
+    "naw": 16,
+    "baris": 2513
+   }
+  ],
+  "burhan": [
+   {
+    "naw": 11,
+    "baris": 3568
+   }
+  ]
+ },
+ "07": {
+  "itqan": [
+   {
+    "naw": 1,
+    "baris": 601
+   }
+  ],
+  "burhan": [
+   {
+    "naw": 9,
+    "baris": 3176
+   }
+  ]
+ },
+ "08": {
+  "itqan": [
+   {
+    "naw": 18,
+    "baris": 3570
+   },
+   {
+    "naw": 20,
+    "baris": 4371
+   }
+  ],
+  "burhan": [
+   {
+    "naw": 13,
+    "baris": 3957
+   }
+  ]
+ },
+ "09": {
+  "itqan": [
+   {
+    "naw": 18,
+    "baris": 3570
+   }
+  ],
+  "burhan": [
+   {
+    "naw": 14,
+    "baris": 4172
+   }
+  ]
+ },
+ "10": {
+  "itqan": [
+   {
+    "naw": 76,
+    "baris": 23215
+   }
+  ],
+  "burhan": [
+   {
+    "naw": 25,
+    "baris": 6481
+   }
+  ]
+ },
+ "11": {
+  "itqan": [
+   {
+    "naw": 22,
+    "baris": 4630
+   },
+   {
+    "naw": 34,
+    "baris": 6107
+   }
+  ],
+  "burhan": [
+   {
+    "naw": 22,
+    "baris": 5496
+   },
+   {
+    "naw": 23,
+    "baris": 5844
+   },
+   {
+    "naw": 39,
+    "baris": 10506
+   }
+  ]
+ },
+ "12": {
+  "itqan": [
+   {
+    "naw": 77,
+    "baris": 23661
+   },
+   {
+    "naw": 78,
+    "baris": 23814
+   },
+   {
+    "naw": 79,
+    "baris": 24425
+   },
+   {
+    "naw": 80,
+    "baris": 24450
+   }
+  ],
+  "burhan": [
+   {
+    "naw": 41,
+    "baris": 10882
+   }
+  ]
+ },
+ "13": {
+  "itqan": [],
+  "burhan": [
+   {
+    "naw": 30,
+    "baris": 8256
+   }
+  ],
+  "ket": "Terjemah Al-Qur'an hampir tidak dibahas ulama klasik; al-Burhan naw' 30 hanya bersinggungan"
+ },
+ "14": {
+  "itqan": [
+   {
+    "naw": 47,
+    "baris": 14526
+   }
+  ],
+  "burhan": [
+   {
+    "naw": 34,
+    "baris": 8931
+   }
+  ]
+ },
+ "15": {
+  "itqan": [
+   {
+    "naw": 43,
+    "baris": 13443
+   },
+   {
+    "naw": 60,
+    "baris": 19608
+   }
+  ],
+  "burhan": [
+   {
+    "naw": 36,
+    "baris": 9593
+   },
+   {
+    "naw": 37,
+    "baris": 9761
+   },
+   {
+    "naw": 7,
+    "baris": 2800
+   }
+  ]
+ },
+ "16": {
+  "itqan": [
+   {
+    "naw": 56,
+    "baris": 16476
+   },
+   {
+    "naw": 57,
+    "baris": 17807
+   },
+   {
+    "naw": 58,
+    "baris": 18262
+   }
+  ],
+  "burhan": [
+   {
+    "naw": 46,
+    "baris": 14704
+   }
+  ]
+ },
+ "17": {
+  "itqan": [
+   {
+    "naw": 64,
+    "baris": 20232
+   }
+  ],
+  "burhan": [
+   {
+    "naw": 38,
+    "baris": 9952
+   }
+  ]
+ }
+}
