@@ -24,6 +24,11 @@
     "w": "w. 1067 H",
     "ket": "<p>Ulama terkemuka dari anak benua India yang ahli dalam ilmu balaghah, kalam, dan tafsir. Catatan-catatan syarah (<em>hasyiyah</em>) beliau atas karya at-Taftazani seperti <em>al-Muthawwal</em> dan tafsir al-Baidhawi sangat luas dijadikan pegangan ulama muta'akhkhirin.</p>"
   },
+  "'Abdul Qahir al-Jurjani": {
+    "ar": "أبو بكر عبد القاهر بن عبد الرحمن الجرجاني",
+    "w": "w. 471 H",
+    "ket": "<p>Imam besar ilmu balaghah, nahwu, dan sastra Arab bermazhab Syafi'i asal Jurjan yang dikenal sebagai peletak dasar ilmu ma'ani dan bayan. Melalui karya monumentalnya <em>Dala'il al-I'jaz</em> dan <em>Asrar al-Balaghah</em>, beliau merumuskan gagasan <em>an-nazhm</em> bahwa keunggulan gaya bahasa Al-Qur'an terletak pada jalinan makna dan susunan kalimat, bukan pada kata lepas.</p>"
+  },
   "'Abdullah bin 'Amir bin Rabi'ah": {
     "ar": "أبو محمد عبد الله بن عامر بن ربيعة العنزي العدوي",
     "w": "w. 85 H",
@@ -524,6 +529,16 @@
     "w": "w. 463 H",
     "ket": "<p>Imam besar ilmu hadits, sejarawan, dan ahli fikih mazhab Syafi'i asal Baghdad, pengarang <em>Tarikh Baghdad</em> dan <em>al-Kifayah fi 'Ilm ar-Riwayah</em>. Pandangannya yang menghimpun peristiwa Hilal bin Umayyah dan 'Uwaimir al-'Ajlani sebagai dua sebab yang berdekatan banyak diikuti an-Nawawi dan as-Suyuthi.</p>"
   },
+  "al-Khathib al-Iskafi": {
+    "ar": "أبو عبد الله محمد بن عبد الله الخطيب الإسكافي",
+    "w": "w. 420 H",
+    "ket": "<p>Ulama besar bahasa Arab, tafsir, dan sastra asal Isfahan (dinisbatkan ke Iskaf dekat Baghdad) yang banyak menelaah rahasia perbedaan redaksi ayat-ayat serupa dalam Al-Qur'an. Karyanya <em>Durrat at-Tanzil wa Ghurrat at-Ta'wil</em> menjadi rujukan pelopor ilmu <em>mutasyabih al-lafzh</em> dan dinukil az-Zarqani dalam bahasan gaya bahasa Al-Qur'an.</p>"
+  },
+  "al-Khathib al-Qazwini": {
+    "ar": "جلال الدين محمد بن عبد الرحمن القزويني المعروف بالخطيب",
+    "w": "w. 739 H",
+    "ket": "<p>Ulama besar ilmu balaghah, bahasa Arab, dan fikih mazhab Syafi'i yang pernah menjabat hakim agung (<em>Qadhi al-Qudhat</em>) di Mesir dan Damaskus. Karyanya <em>Talkhish al-Miftah</em> dan <em>al-Idhah fi 'Ulum al-Balaghah</em> menjadi rujukan induk perumusan <em>musawah</em>, <em>ijaz</em>, dan <em>ithnab</em> yang dinukil as-Suyuthi dalam <em>al-Itqan</em>.</p>"
+  },
   "al-Khaththabi": {
     "ar": "أبو سليمان حمد بن محمد بن إبراهيم الخطابي البستي",
     "w": "w. 388 H",
@@ -879,6 +894,11 @@
     "w": "w. 1776 M",
     "ket": "<p>Filsuf empiris dan sejarawan asal Skotlandia pada abad ke-18 yang banyak memengaruhi arus pemikiran skeptis modern di Barat. Esainya tentang mukjizat dalam <em>An Enquiry Concerning Human Understanding</em> menjadi salah satu rujukan paling masyhur bagi argumen yang menolak mukjizat atas nama pelanggaran hukum alam.</p>"
   },
+  "Dhiya'uddin Ibnul Atsir": {
+    "ar": "أبو الفتح ضياء الدين نصر الله بن محمد بن الأثير الجزري",
+    "w": "w. 637 H",
+    "ket": "<p>Sastrawan besar, kritikus balaghah, dan wazir asal Jazirah Ibnu 'Umar yang masyhur lewat kitab <em>al-Matsal as-Sa'ir fi Adab al-Katib wa asy-Sya'ir</em> (saudara kandung ahli hadits Majduddin dan sejarawan 'Izzuddin Ibnul Atsir). Pandangannya tentang <em>ijaz</em> dan adab perbandingan QS. al-Baqarah 2:179 dinukil dalam <em>al-Burhan</em> dan <em>al-Itqan</em>.</p>"
+  },
   "Ernest Renan": {
     "ar": "إرنست رينان",
     "w": "w. 1892 M",
@@ -933,6 +953,11 @@
     "ar": "حسان بن عطية المحاربي",
     "w": "w. ±130 H",
     "ket": "<p>Ulama tabi'in yang ahli fikih, hadits, dan ibadah dari Damaskus, murid para sahabat dan tabi'in senior Syam. Perkataannya bahwa Jibril turun membawa sunnah sebagaimana ia turun membawa Al-Qur'an banyak dikutip ulama ushul dan hadits.</p>"
+  },
+  "Hazim al-Qarthajanni": {
+    "ar": "أبو الحسن حازم بن محمد بن حسن القرطاجني",
+    "w": "w. 684 H",
+    "ket": "<p>Ulama besar bahasa Arab, balaghah, kritik sastra, dan penyair terkemuka asal Cartagena (Qarthajannah), Andalusia, yang menetap dan wafat di Tunis. Karyanya yang monumental, <em>Minhaj al-Bulagha' wa Siraj al-Udaba'</em>, dinukil az-Zarkasyi dalam <em>al-Burhan</em> dan as-Suyuthi dalam <em>al-Itqan</em> mengenai kesinambungan kefasihan Al-Qur'an tanpa jeda kelemahan manusiawi.</p>"
   },
   "Henri Milne-Edwards": {
     "ar": "هنري ميلن إدواردز",
@@ -1008,6 +1033,11 @@
     "ar": "شرف الدين محمد بن عبد الله بن أبي الفضل المرسي",
     "w": "w. 655 H",
     "ket": "<p>Ulama tafsir, bahasa Arab, dan 'ulumul Qur'an asal Murcia (Andalusia) yang lama bermukim di Syam dan Mesir. Uraiannya tentang keluasan cabang ilmu di dalam Al-Qur'an banyak dinukil as-Suyuthi dalam <em>al-Itqan</em>.</p>"
+  },
+  "Ibnu Abi al-Hadid": {
+    "ar": "عز الدين عبد الحميد بن هبة الله بن أبي الحديد المدائني",
+    "w": "w. 656 H",
+    "ket": "<p>Sastrawan, ahli balaghah, dan sejarawan asal al-Mada'in yang lama berkarya di Baghdad, pengarang kitab balaghah <em>al-Falak ad-Da'ir</em> dan <em>Syarh Nahj al-Balaghah</em>. Penegasannya bahwa tingkatan kefasihan ucapan hanya dapat ditimbang lewat rasa bahasa (<em>dzauq</em>) yang terlatih oleh ilmu bayan dinukil az-Zarkasyi dalam <em>al-Burhan</em> dan as-Suyuthi dalam <em>al-Itqan</em>.</p>"
   },
   "Ibnu Abi Dawud": {
     "ar": "أبو بكر عبد الله بن سليمان بن الأشعث السجستاني (ابن أبي داود)",
@@ -1104,6 +1134,11 @@
     "w": "w. 151 H",
     "ket": "<p>Sejarawan Islam generasi awal asal Madinah yang dijuluki imam para ahli sirah dan peperangan (<em>al-maghazi</em>). Karyanya <em>as-Sirah an-Nabawiyyah</em> yang disunting Ibnu Hisyam menjadi rujukan utama sejarah hidup Nabi ﷺ dan banyak dinukil ath-Thabari dalam riwayat sebab turunnya ayat.</p>"
   },
+  "Ibnu Jinni": {
+    "ar": "أبو الفتح عثمان بن جني الموصلي",
+    "w": "w. 392 H",
+    "ket": "<p>Imam besar ilmu nahwu, sharaf, qira'at, dan sastra Arab asal Mosul yang menetap di Baghdad, murid utama Abu 'Ali al-Farisi dan pengarang kitab monumental <em>al-Khasha'ish</em> serta <em>al-Muhtasab</em>. Pandangannya bahwa penambahan huruf seperti <em>kaf</em> pada QS. asy-Syura 42:11 berfungsi setara pengulangan kalimat untuk meneguhkan makna dinukil az-Zarkasyi dan as-Suyuthi.</p>"
+  },
   "Ibnu Katsir": {
     "ar": "عماد الدين إسماعيل بن عمر بن كثير الدمشقي",
     "w": "w. 774 H",
@@ -1198,6 +1233,11 @@
     "ar": "شمس الدين أبو الخير محمد بن محمد بن محمد الجزري",
     "w": "w. 833 H",
     "ket": "<p>Imam besar ilmu qira'at, tajwid, dan hadits mazhab Syafi'i asal Damaskus yang wafat di Syiraz. Karya monumentalnya <em>an-Nasyr fi al-Qira'at al-'Asyr</em> dan <em>Muqaddimah al-Jazariyyah</em> menjadi rujukan induk qira'at sepuluh dan bahasan tujuh huruf Al-Qur'an.</p>"
+  },
+  "Ibnul Khasysyab": {
+    "ar": "أبو محمد عبد الله بن أحمد بن أحمد البغدادي المعروف بابن الخشاب",
+    "w": "w. 567 H",
+    "ket": "<p>Ulama besar nahwu, bahasa Arab, tafsir, dan hadits terkemuka asal Baghdad pada abad keenam Hijriah. Uraiannya mengenai sikap ulama terhadap penggunaan istilah huruf tambahan (<em>za'id</em>) dalam Al-Qur'an dinukil as-Suyuthi dalam <em>al-Itqan</em> sebagai pijakan penegasan bahwa tiada satu pun huruf Al-Qur'an yang sia-sia.</p>"
   },
   "Ibnul Labban": {
     "ar": "شمس الدين محمد بن أحمد بن عبد المؤمن المصري (ابن اللبان)",
