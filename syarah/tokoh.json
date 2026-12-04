@@ -39,6 +39,11 @@
     "w": "w. 1067 H",
     "ket": "<p>Ulama terkemuka dari anak benua India yang ahli dalam ilmu balaghah, kalam, dan tafsir. Catatan-catatan syarah (<em>hasyiyah</em>) beliau atas karya at-Taftazani seperti <em>al-Muthawwal</em> dan tafsir al-Baidhawi sangat luas dijadikan pegangan ulama muta'akhkhirin.</p>"
   },
+  "'Abdul Lathif al-Kazarani": {
+    "ar": "المولى عبد اللطيف الكازراني النجفي",
+    "w": "penulis yang dinisbati Mir'at al-Anwar",
+    "ket": "<p>Sosok asal Najaf yang disebut az-Zarqani dalam <em>Manahil al-'Irfan</em> (tercetak <em>al-Kazalani</em>) sebagai pengarang kitab tafsir Syi'ah <em>Mir'at al-Anwar wa Misykat al-Asrar</em>. Dalam catatan bibliografi ulama Syi'ah dan telaah Muhammad Husain adz-Dzahabi, kitab yang sarat ta'wil batin tersebut dikenal luas pula sebagai karya Abu al-Hasan al-'Amili al-Futuni (w. 1138 H).</p>"
+  },
   "'Abdul Malik bin Marwan": {
     "ar": "عبد الملك بن مروان بن الحكم الأموي",
     "w": "w. 86 H",
@@ -114,10 +119,20 @@
     "w": "w. 78 H",
     "ket": "<p>Tokoh <em>mukhadhram</em> dan pemuka tabi'in serta ahli fikih terkemuka yang diutus Khalifah 'Umar bin al-Khaththab ke negeri Syam untuk mengajarkan agama kepada penduduknya, sehingga bergelar <em>Syaikh Ahlisy Syam</em>. Melalui jalurnya diriwayatkan kisah sepuluh sahabat yang belajar di Masjid Quba'.</p>"
   },
+  "'Abdurrahman bin Kaisan al-Ashamm": {
+    "ar": "أبو بكر عبد الرحمن بن كيسان الأصم البصري",
+    "w": "w. ±200 H",
+    "ket": "<p>Ulama ilmu kalam dan ahli tafsir terkemuka kalangan Mu'tazilah Bashrah generasi awal yang menyusun kitab tafsir besar bercorak akidah Mu'tazilah. Namanya dicatat Ibnu Taimiyah dan as-Suyuthi dalam <em>al-Itqan</em> sebagai salah seorang pelopor tafsir Mu'tazilah sebelum al-Jubba'i dan az-Zamakhsyari.</p>"
+  },
   "'Abdurrahman bin Zaid bin Aslam": {
     "ar": "عبد الرحمن بن زيد بن أسلم",
     "w": "w. 182 H",
     "ket": "<p>Ulama tabi'ut tabi'in dari Madinah, putra Zaid bin Aslam, yang banyak meriwayatkan tafsir dari ayahnya. Riwayat tafsirnya kerap dikutip oleh Ibnu Jarir ath-Thabari dengan tetap diperhatikan sisi kritik sanad oleh ahli hadits.</p>"
+  },
+  "'Abdurrazzaq al-Kasyani": {
+    "ar": "كمال الدين عبد الرزاق بن أحمد الكاشاني (القاشاني)",
+    "w": "w. ±730–736 H",
+    "ket": "<p>Penulis tasawuf dan pensyarah karya-karya Muhyiddin Ibnu 'Arabi asal Kasyan, Persia, yang mengarang kitab <em>Ta'wilat al-Qur'an</em> dan <em>Ishthilahat ash-Shufiyyah</em>. Para peneliti tafsir seperti Muhammad Husain adz-Dzahabi menegaskan bahwa tafsir bercorak <em>isyari</em> dua jilid cetakan al-Amiriyyah (1287 H) yang populer atas nama Ibnu 'Arabi sesungguhnya disusun oleh dirinya.</p>"
   },
   "'Abdurrazzaq ash-Shan'ani": {
     "ar": "أبو بكر عبد الرزاق بن همام الصنعاني اليماني",
@@ -138,6 +153,11 @@
     "ar": "أبو عبد الرحمن عبد الله بن حبيب السلمي الكوفي",
     "w": "w. 74 H",
     "ket": "<p>Tabi'in besar dan imam qira'at terkemuka di Kufah yang menimba bacaan Al-Qur'an dari 'Utsman, 'Ali, Zaid bin Tsabit, Ubay bin Ka'b, dan Ibnu Mas'ud, lalu mengajarkannya di Masjid Kufah selama empat puluh tahun. Kesaksiannya tentang kehadiran Zaid bin Tsabit dalam setoran terakhir dinukil az-Zarkasyi dalam <em>al-Burhan</em>.</p>"
+  },
+  "Abu 'Abdurrahman as-Sulami ash-Shufi": {
+    "ar": "أبو عبد الرحمن محمد بن الحسين السلمي النيسابوري الصوفي",
+    "w": "w. 412 H",
+    "ket": "<p>Tokoh besar tasawuf dan penulis biografi sufi asal Naisabur (berbeda dari tabi'in ahli qira'at Kufah Abu 'Abdurrahman 'Abdullah bin Habib as-Sulami, w. 74 H), guru Imam Abu al-Qasim al-Qusyairi. Karyanya <em>Haqa'iq at-Tafsir</em> menghimpun ungkapan isyarat batin kaum sufi atas Al-Qur'an dan menuai teguran keras al-Wahidi serta penilaian berimbang dari Ibnush Shalah dan Ibnu Taimiyah.</p>"
   },
   "Abu 'Ali al-Farisi": {
     "ar": "أبو علي الحسن بن أحمد بن عبد الغفار الفارسي",
@@ -414,6 +434,11 @@
     "w": "w. 63 H",
     "ket": "<p>Tabi'in senior yang tepercaya, ahli ibadah, dan murid utama 'Abdullah bin Mas'ud di Kufah. Namanya terkenal dalam pembahasan awal turunnya Al-Qur'an sebagai perawi hadits <em>mursal</em> tentang turunnya Surah al-Fatihah yang dinukil al-Baihaqi dan al-Wahidi.</p>"
   },
+  "Abu Manshur ad-Dailami": {
+    "ar": "أبو منصور شهردار بن شيرويه بن شهردار الديلمي الهمذاني",
+    "w": "w. 558 H",
+    "ket": "<p>Ulama ahli hadits asal Hamadzan, putra penyusun kitab <em>al-Firdaus</em>, yang menyusun sanad-sanad kitab ayahnya dalam <em>Musnad al-Firdaus</em>. Namanya disebut az-Zarqani (tercetak <em>ad-Dulaimi</em>) sebagai periwayat jalur <em>marfu'</em> lemah bagi atsar 'Ali bin Abi Thalib tentang berbicara sesuai kadar pemahaman manusia.</p>"
+  },
   "Abu Mas'ud al-Badri": {
     "ar": "أبو مسعود عقبة بن عمرو الأنصاري البدري",
     "w": "w. ±40 H",
@@ -529,6 +554,11 @@
     "w": "abad ke-1 H",
     "ket": "<p>Tokoh Yahudi Bani Nadhir di Madinah sekaligus saudara kandung Huyayy bin Akhthab. Namanya disebut dalam riwayat lemah yang dikutip Ibnu Ishaq dan sejumlah kitab tafsir ketika ia mendengar Rasulullah ﷺ membaca pembuka Surah al-Baqarah lalu mengajak kaumnya menerka batas usia umat Islam melalui <em>hisab al-jummal</em>.</p>"
   },
+  "Abu Yazid al-Bisthami": {
+    "ar": "أبو يزيد طيفور بن عيسى البسطامي",
+    "w": "w. 261 H",
+    "ket": "<p>Tokoh besar tasawuf generasi awal asal Bistham, Khurasan, yang masyhur akan kezuhudan dan ketajaman ungkapan kerohaniannya. Imam al-Ghazali secara tegas membela kehormatannya dengan menolak kesahihan nisbat ucapan <em>subhani</em> kepadanya, atau memahaminya semata sebagai penuturan ulang firman Allah (<em>hikayah</em>) bila memang pernah terdengar.</p>"
+  },
   "Abu Zaid Qais bin as-Sakan": {
     "ar": "أبو زيد قيس بن السكن الأنصاري الخزرجي",
     "w": "w. ±15 H",
@@ -634,6 +664,11 @@
     "w": "abad ke-5 H",
     "ket": "<p>Ulama qira'at dan ahli waqaf-ibtida' klasik, pengarang kitab masyhur <em>al-Mursyid fi al-Waqf wa al-Ibtida'</em>. Penjelasannya mengenai hikmah kemunculan lafaz <em>kalla</em> yang terbatas pada surah-surah Makkiyah di separuh akhir Al-Qur'an dinukil Imam as-Suyuthi dalam <em>al-Itqan</em>.</p>"
   },
+  "al-'Uqaili": {
+    "ar": "أبو جعفر محمد بن عمرو بن موسى العقيلي المكي",
+    "w": "w. 322 H",
+    "ket": "<p>Imam besar ahli hadits dan kritikus perawi (<em>al-jarh wa at-ta'dil</em>) asal Hijaz yang menyusun kitab masyhur <em>adh-Dhu'afa' al-Kabir</em>. Namanya dirujuk az-Zarqani dalam catatan kaki untuk menunjukkan jalur <em>marfu'</em> yang lemah atas riwayat larangan menyampaikan hadits yang melampaui jangkauan akal pendengar.</p>"
+  },
   "al-A'masy": {
     "ar": "أبو محمد سليمان بن مهران الأسدي الكاهلي الكوفي (الأعمش)",
     "w": "w. 148 H",
@@ -734,6 +769,11 @@
     "w": "w. 207 H",
     "ket": "<p>Imam besar nahwu madrasah Kufah dan pengarang kitab tafsir kebahasaan klasik <em>Ma'ani al-Qur'an</em>. Beliau termasuk ulama yang berpendapat kata Al-Qur'an tanpa hamzah karena diturunkan dari kata <em>al-qara'in</em> mengingat ayat-ayatnya saling menguatkan satu sama lain.</p>"
   },
+  "al-Firyabi": {
+    "ar": "أبو عبد الله محمد بن يوسف بن واقد الضبي الفريابي",
+    "w": "w. 212 H",
+    "ket": "<p>Imam besar ahli hadits tepercaya (<em>tsiqah</em>) asal Firyab yang menetap di Qaisariyah, Syam, murid utama Sufyan ats-Tsauri sekaligus guru Imam al-Bukhari (berbeda dari Ja'far bin Muhammad al-Firyabi, w. 301 H). Melalui jalurnya dari Sufyan, as-Suyuthi dan az-Zarqani menukil hadits <em>mursal</em> al-Hasan al-Bashri tentang sisi lahir dan batin ayat Al-Qur'an.</p>"
+  },
   "al-Ghazali": {
     "ar": "أبو حامد محمد بن محمد الغزالي",
     "w": "w. 505 H",
@@ -763,6 +803,11 @@
     "ar": "أبو عبد الله الحسين بن الحسن الحليمي",
     "w": "w. 403 H",
     "ket": "<p>Ulama besar mazhab Syafi'i, ahli hadits, dan hakim terkemuka di kawasan Transoxiana dan Khurasan, pengarang kitab <em>al-Minhaj fi Syu'ab al-Iman</em>. Beliau termasuk ulama yang berpendapat Al-Qur'an diturunkan ke langit dunia tiap Lailatul Qadar sesuai kadar satu tahun.</p>"
+  },
+  "al-Hallaj": {
+    "ar": "أبو المغيث الحسين بن منصور الحلاج",
+    "w": "w. 309 H",
+    "ket": "<p>Tokoh sufi kontroversial asal Fars yang menetap di Baghdad dan dihukum mati pada masa Khalifah al-Muqtadir karena ucapan-ucapan <em>syathahat</em> ekstrem yang dinilai menyalahi syariat oleh mayoritas ulama masanya. Imam al-Ghazali menyebutnya sebagai contoh yang ditiru para penutur <em>syathahat</em> yang membahayakan orang awam.</p>"
   },
   "al-Haralli": {
     "ar": "أبو الحسن علي بن أحمد الحرالي المراكشي",
@@ -1079,6 +1124,11 @@
     "w": "w. ±55 H",
     "ket": "<p>Tabi'in senior, ahli ibadah terkemuka, dan pengajar Al-Qur'an masyhur di Bashrah dari Bani Tamim (dalam sebagian cetakan modern ditulis <em>'Amir bin 'Abdul Qais</em>). Dalam literatur sejarah qira'at, namanya dicatat sebagai pengajar yang mendampingi Mushaf Bashri pada masa Khalifah 'Utsman bin 'Affan.</p>"
   },
+  "'Amr bin 'Ubaid": {
+    "ar": "أبو عثمان عمرو بن عبيد بن باب البصري",
+    "w": "w. 144 H",
+    "ket": "<p>Tokoh senior dan penyebar utama paham Mu'tazilah di Bashrah bersama Washil bin 'Atha' yang dikenal tekun beribadah namun berpaham Qadariyah dan Mu'tazilah. Ia turut merumuskan pokok-pokok akidah Mu'tazilah serta menulis tafsir yang berpijak pada ajaran alirannya.</p>"
+  },
   "'Amr bin al-'Ash": {
     "ar": "عمرو بن العاص بن وائل السهمي القرشي",
     "w": "w. 43 H",
@@ -1198,6 +1248,11 @@
     "ar": "رضي الدين أبو الفضائل الحسن بن محمد بن الحسن الصغاني",
     "w": "w. 650 H",
     "ket": "<p>Ulama besar hadits, bahasa Arab, dan penyusun kamus terkemuka bermazhab Hanafi asal Lahore yang menetap di Baghdad, pengarang kamus besar <em>al-'Ubab az-Zakhir</em> dan <em>at-Takmilah</em>. Penisbatannya atas bait syair kuda Zahdam kepada penyair Suhaim bin Watsil al-Yarbu'i dinukil az-Zarkasyi dalam <em>al-Burhan</em>.</p>"
+  },
+  "ash-Shahib bin 'Abbad": {
+    "ar": "الصاحب أبو القاسم إسماعيل بن عباد الطالقاني",
+    "w": "w. 385 H",
+    "ket": "<p>Menteri besar Dinasti Buwaihi di Rayy sekaligus sastrawan, ahli bahasa, penyusun kamus <em>al-Muhith</em>, dan tokoh pemuka aliran Mu'tazilah abad keempat Hijriah. Beliau yang mengangkat al-Qadhi 'Abdul Jabbar menjadi hakim agung (<em>Qadhi al-Qudhat</em>) di Rayy; pertanyaannya tentang perbedaan wazan <em>syakir</em> dan <em>kafur</em> dalam QS. al-Insan 76:3 serta jawaban al-Qadhi 'Abdul Jabbar direkam Imam az-Zarkasyi dalam <em>al-Burhan</em>.</p>"
   },
   "ash-Shawi": {
     "ar": "أبو العباس أحمد بن محمد الصاوي المالكي الخلوتي",
@@ -1384,6 +1439,11 @@
     "w": "w. 124 H",
     "ket": "<p>Imam besar tabi'in, ahli fikih, sirah, dan hadits di Madinah dan Syam yang memelopori pembukuan hadits secara resmi pada masa Khalifah 'Umar bin 'Abdul 'Aziz. Uraiannya tentang dua ragam wahyu dinukil as-Suyuthi dalam <em>al-Itqan</em>.</p>"
   },
+  "Babak al-Khurrami": {
+    "ar": "بابك الخرمي",
+    "w": "w. 223 H",
+    "ket": "<p>Pemimpin pemberontakan kelompok al-Khurramiyyah atau al-Babakiyyah di wilayah Azerbaijan pada masa Khalifah al-Ma'mun hingga al-Mu'tashim dari Dinasti Abbasiyah. Gerakannya dipengaruhi ajaran serba bebas asal Persia yang menghalalkan larangan syariat sebelum akhirnya ditumpas pada 222–223 H.</p>"
+  },
   "Badruddin al-'Aini": {
     "ar": "بدر الدين أبو محمد محمود بن أحمد العيني الحنفي",
     "w": "w. 855 H",
@@ -1473,6 +1533,11 @@
     "ar": "مصطفى بن عبد الله القسطنطيني (كاتب جلبي / حاجي خليفة)",
     "w": "w. 1067 H",
     "ket": "<p>Sejarawan, ahli bibliografi, dan cendekiawan ensiklopedis besar Kesultanan Utsmaniyah asal Istanbul yang masyhur dengan julukan Katib Chalabi dan Haji Khalifah. Karyanya yang monumental <em>Kasyf azh-Zhunun 'an Asami al-Kutub wa al-Funun</em> memuat keterangan ribuan kitab klasik, termasuk pujiannya atas <em>Tafsir an-Nasafi</em> yang dinukil az-Zarqani.</p>"
+  },
+  "Hamdan Qirmath": {
+    "ar": "حمدان بن الأشعث القرمطي",
+    "w": "akhir abad ke-3 H",
+    "ket": "<p>Pemimpin awal gerakan al-Qaramithah dari wilayah sekitar Kufah dan Wasith di Irak pada paruh kedua abad ketiga Hijriah. Kepadanya dinisbatkan sekte Qaramithah yang dikenal mempraktikkan ta'wil batin ekstrem dan sempat mengguncang dunia Islam dengan pemberontakan berdarah.</p>"
   },
   "Hammam bin Munabbih": {
     "ar": "أبو عقبة همام بن منبه بن كامل الصنعاني",
@@ -1809,6 +1874,11 @@
     "w": "w. 150 H",
     "ket": "<p>Imam besar ahli hadits, fikih, dan tafsir di Makkah pada abad kedua Hijriah yang dikenal sebagai pelopor pembukuan hadits di wilayah Hijaz. Ia meriwayatkan hadits bacaan Nabi ﷺ dari Ibnu Abi Mulaikah yang dibahas para ulama hadits terkait keterputusan sanadnya menuju Ummu Salamah.</p>"
   },
+  "Ibnu Kamal Basya": {
+    "ar": "شمس الدين أحمد بن سليمان المعروف بابن كمال باشا الرومي الحنفي",
+    "w": "w. 940 H",
+    "ket": "<p>Ulama besar mazhab Hanafi, ahli tafsir, fikih, ushul, bahasa, dan sejarah yang menjabat Syaikhul Islam Kesultanan Utsmaniyah pada masa Sultan Sulaiman al-Qanuni. Di antara ratusan karya dan risalah ilmiahnya adalah <em>Hasyiyah 'ala al-Kasysyaf</em> yang disebut az-Zarqani di jajaran catatan pinggir penting atas tafsir az-Zamakhsyari.</p>"
+  },
   "Ibnu Katsir": {
     "ar": "عماد الدين إسماعيل بن عمر بن كثير الدمشقي",
     "w": "w. 774 H",
@@ -2038,6 +2108,11 @@
     "ar": "أبو إسحاق إسماعيل بن جعفر بن أبي كثير الأنصاري المدني",
     "w": "w. 180 H",
     "ket": "<p>Imam besar hadits, fikih, dan qira'at asal Madinah yang kemudian mengajar di Baghdad serta dikenal sebagai perawi tepercaya dalam <em>Kutubus Sittah</em>. Melalui jalur Sulaiman bin Jammaz, dialah perawi utama hitungan ayat <em>al-Madani al-Akhir</em> dari Abu Ja'far dan Syaibah bin Nashah.</p>"
+  },
+  "Isma'il bin Ja'far ash-Shadiq": {
+    "ar": "إسماعيل بن جعفر الصادق العلوي",
+    "w": "w. ±143 H",
+    "ket": "<p>Putra sulung Imam Ja'far ash-Shadiq yang wafat semasa hidup ayahnya (berbeda dari imam qira'at dan ahli hadits Isma'il bin Ja'far al-Anshari, w. 180 H). Kepadanya dinisbatkan kelompok Isma'iliyah yang meyakini hak imamah tetap berlanjut pada dirinya atau keturunannya.</p>"
   },
   "'Iyadh bin Himar": {
     "ar": "عياض بن حمار المجاشعي التميمي",
@@ -2304,6 +2379,11 @@
     "w": "w. 146 H",
     "ket": "<p>Ahli nasab, sejarah, dan penyusun tafsir panjang asal Kufah, ayah dari sejarawan Hisyam al-Kalbi. Para imam ahli hadits menilainya ditinggalkan riwayatnya (<em>matruk</em>) dan menuduhnya berdusta, sehingga jalurnya dari Abu Shalih Badzam menuju Ibnu 'Abbas digolongkan as-Suyuthi sebagai jalur tafsir paling lemah.</p>"
   },
+  "Muhammad bin Isma'il": {
+    "ar": "محمد بن إسماعيل بن جعفر الصادق",
+    "w": "akhir abad ke-2 H",
+    "ket": "<p>Cucu Imam Ja'far ash-Shadiq melalui putra sulungnya, Isma'il, yang menjadi poros nisbat sebagian cabang Isma'iliyah dan kelompok Sab'iyyah. Sejumlah aliran kebatinan klasik mengklaim kemunculan atau kewenangannya sebagai imam ketujuh dalam rangkaian mereka.</p>"
+  },
   "Muhammad bin Ka'b al-Qurazhi": {
     "ar": "أبو حمزة محمد بن كعب بن سليم القرظي المدني",
     "w": "w. 118 H",
@@ -2338,6 +2418,11 @@
     "ar": "محب الله بن عبد الشكور البهاري الهندي",
     "w": "w. 1119 H",
     "ket": "<p>Ulama besar ushul fikih, ilmu mantiq, dan mazhab Hanafi asal Bihar, India, yang pernah menjabat hakim agung (<em>Qadhi al-Qudhat</em>) pada masa Sultan Aurangzeb 'Alamgir. Karyanya yang paling masyhur, <em>Musallam ats-Tsubut</em> dalam ilmu ushul fikih, menjadi rujukan utama di dunia Islam dan dikutip az-Zarqani tentang ijma' bahwa riwayat <em>ahad</em> pasti bukan Al-Qur'an.</p>"
+  },
+  "Muhyiddin Ibnu 'Arabi": {
+    "ar": "محيي الدين أبو عبد الله محمد بن علي بن عربي الحاتمي الطائي",
+    "w": "w. 638 H",
+    "ket": "<p>Tokoh sufi filsafati yang amat masyhur asal Murcia, Andalusia, dan wafat di Damaskus, pengarang <em>al-Futuhat al-Makkiyyah</em> dan <em>Fushush al-Hikam</em> (jangan tertukar dengan ahli fikih Maliki pengarang <em>Ahkam al-Qur'an</em>, Abu Bakr Ibnul 'Arabi, w. 543 H). Kitab tafsir dua jilid yang dicetak atas namanya pada 1287 H oleh banyak peneliti dipastikan sebagai karya 'Abdurrazzaq al-Kasyani.</p>"
   },
   "Mujahid": {
     "ar": "مجاهد بن جبر المكي",
@@ -2474,6 +2559,11 @@
     "w": "w. 238 H",
     "ket": "<p>Imam besar qira'at asal Bashrah yang masyhur dengan julukan Ruwais dan diakui sebagai murid Imam Ya'qub al-Hadhrami yang paling cerdas serta tajam penguasaannya. Ia menjadi perawi utama pertama bagi qira'at mutawatir Ya'qub al-Hadhrami dan banyak menerima penuntut ilmu qira'at di Bashrah hingga wafatnya.</p>"
   },
+  "Ruzbahan al-Baqli asy-Syirazi": {
+    "ar": "أبو محمد روزبهان بن أبي نصر البقلي الشيرازي",
+    "w": "w. 606 H",
+    "ket": "<p>Tokoh tasawuf asal Shiraz, Persia, pengarang kitab tafsir <em>isyari</em> <em>'Ara'is al-Bayan fi Haqa'iq al-Qur'an</em>. Dalam kitabnya ia banyak menghimpun dan memadukan ungkapan batin kaum sufi terdahulu dari <em>Haqa'iq at-Tafsir</em> karya as-Sulami dan <em>Latha'if al-Isyarat</em> karya al-Qusyairi, sehingga sebagian uraiannya dikritik ulama karena jauh dari makna bahasa ayat.</p>"
+  },
   "Sa'd bin Abi Waqqash": {
     "ar": "سعد بن أبي وقاص الزهري القرشي",
     "w": "w. 55 H",
@@ -2508,6 +2598,11 @@
     "ar": "أبو عثمان سعيد بن منصور الخراساني المكي",
     "w": "w. 227 H",
     "ket": "<p>Imam besar ahli hadits dan penghafal hadits terkemuka asal Khurasan yang bermukim di Makkah, guru Imam Muslim dan Abu Dawud. Karyanya <em>Sunan Sa'id bin Manshur</em> menjadi rujukan klasik penting bagi hadits hukum, tafsir, serta riwayat atsar masa Khalifah 'Umar bin al-Khaththab.</p>"
+  },
+  "Sahl at-Tustari": {
+    "ar": "أبو محمد سهل بن عبد الله بن يونس التستري",
+    "w": "w. 283 H",
+    "ket": "<p>Imam besar tasawuf sunni, ahli ibadah, dan mufasir awal asal Tustar (Khuzestan) yang lama menetap di Bashrah (wafat 283 H; tercetak keliru 383 H pada sebagian cetakan <em>Manahil</em>). Himpunan penjelasan ayatnya dalam <em>Tafsir at-Tustari</em> memadukan isyarat batin kaum sufi dengan pembelaan terhadap makna lahiriah dan akidah Ahlussunnah.</p>"
   },
   "Sahl bin Sa'd": {
     "ar": "سهل بن سعد الساعدي الأنصاري",
@@ -2568,6 +2663,11 @@
     "ar": "أبو بشر عمرو بن عثمان بن قنبر (سيبويه)",
     "w": "w. 180 H",
     "ket": "<p>Imam besar ilmu nahwu dan pelopor ilmu bunyi bahasa Arab dari madrasah Bashrah, murid utama al-Khalil bin Ahmad. Karyanya yang monumental, <em>al-Kitab</em>, merupakan rujukan induk pertama yang merumuskan pembagian sifat bunyi huruf hijaiyah seperti <em>mahmusah–majhurah</em>, <em>syadidah–rakhwah</em>, dan <em>muthbaqah–munfatihah</em>.</p>"
+  },
+  "Sirajuddin al-Bulqini": {
+    "ar": "سراج الدين أبو حفص عمر بن رسلان الكناني البلقيني الشافعي",
+    "w": "w. 805 H",
+    "ket": "<p>Imam besar dan mujtahid mazhab Syafi'i, ahli hadits, dan mufti agung Mesir yang bergelar <em>Syaikhul Islam</em>, ayahanda Jalaluddin al-Bulqini (w. 824 H) sekaligus guru Imam Ibnu Hajar al-'Asqalani. Ia masyhur dalam <em>al-Itqan</em> lewat fatwa tegasnya melawan pemenggalan paksa Ayat Kursi kaum Bathiniyah serta ucapannya tentang mencabut paham Mu'tazilah dari <em>al-Kasysyaf</em>.</p>"
   },
   "Sufyan ats-Tsauri": {
     "ar": "أبو عبد الله سفيان بن سعيد بن مسروق الثوري الكوفي",
@@ -2839,6 +2939,11 @@
     "w": "w. 197 H",
     "ket": "<p>Perawi utama kedua Qira'ah Imam Nafi' al-Madani asal Mesir yang mengembara ke Madinah untuk berguru langsung kepada Imam Nafi' hingga dijuluki Warsy karena kulitnya yang sangat putih. Riwayatnya dari Imam Nafi' berciri khas <em>naql</em>, <em>badal</em>, dan <em>taqlil</em>, serta hingga kini diamalkan luas di Maroko, Aljazair, dan Afrika Barat.</p>"
   },
+  "Washil bin 'Atha'": {
+    "ar": "أبو حذيفة واصل بن عطاء الغزال البصري",
+    "w": "w. 131 H",
+    "ket": "<p>Tokoh pendiri aliran Mu'tazilah asal Madinah yang menetap di Bashrah; sejarah aliran ini bermula saat ia memisahkan diri (<em>i'tazala</em>) dari majelis al-Hasan al-Bashri karena berpendapat pelaku dosa besar berada pada posisi antara iman dan kufur (<em>al-manzilah baina al-manzilatain</em>).</p>"
+  },
   "Watsilah bin al-Asqa'": {
     "ar": "واثلة بن الأسقع الليثي الكناني",
     "w": "w. 83 H",
@@ -2918,6 +3023,11 @@
     "ar": "أبو خالد يزيد بن هارون السلمي الواسطي",
     "w": "w. 206 H",
     "ket": "<p>Imam besar, penghafal hadits tepercaya, dan ahli tafsir generasi <em>tabi'ut tabi'in</em> asal Wasith, Irak, guru Imam Ahmad bin Hanbal dan Ibnu Abi Syaibah. Beliau termasuk barisan awal ulama abad kedua–ketiga Hijriah yang membukukan riwayat <strong>tafsir <em>bil ma'tsur</em></strong> dari para sahabat dan tabi'in.</p>"
+  },
+  "Yunus bin 'Ubaid": {
+    "ar": "أبو عبد الله يونس بن عبيد بن دينار العبدي البصري",
+    "w": "w. 139 H",
+    "ket": "<p>Imam besar ahli hadits tepercaya (<em>tsiqah tsabt</em>), ahli fikih, dan teladan wara' dari kalangan tabi'ut tabi'in di Bashrah yang merupakan murid senior al-Hasan al-Bashri dan Muhammad bin Sirin. Namanya tercantum dalam sanad al-Firyabi dari Sufyan ats-Tsauri yang meriwayatkan hadits <em>mursal</em> al-Hasan tentang <em>zhahr</em> dan <em>bathn</em> Al-Qur'an.</p>"
   },
   "Yunus bin Habib": {
     "ar": "أبو عبد الرحمن يونس بن حبيب الضبي البصري",
