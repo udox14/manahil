@@ -49,6 +49,16 @@
     "w": "w. 373 H",
     "ket": "<p>Ulama besar mazhab Hanafi, ahli tafsir, dan penulis nasihat agama asal Samarkand yang digelari <em>Imam al-Huda</em>, pengarang <em>Bahr al-'Ulum</em> dan <em>al-Bustan</em>. Pilihannya bahwa dua qira'at berbeda makna berkedudukan seperti dua ayat tersendiri dinukil az-Zarkasyi dan as-Suyuthi.</p>"
   },
+  "Abu al-Qasim asy-Syathibi": {
+    "ar": "أبو القاسم بن فيرّه بن خلف الرعيني الشاطبي",
+    "w": "w. 590 H",
+    "ket": "<p>Imam besar ilmu qira'at asal Syathibah, Andalusia, yang menetap dan mengajar di Kairo, penyusun nazham monumental <em>Hirz al-Amani</em> (<em>asy-Syathibiyyah</em>) tentang qira'at tujuh (berbeda dari pakar ushul fikih Abu Ishaq asy-Syathibi, w. 790 H). Pandangannya yang membedakan himpunan mushaf Abu Bakar dan 'Utsman dinukil Abu Syamah dalam <em>al-Burhan</em>.</p>"
+  },
+  "Abu Bakar al-Wasithi": {
+    "ar": "أبو بكر الواسطي",
+    "w": "ulama qira'at klasik",
+    "ket": "<p>Ulama ahli qira'at klasik yang disebut Imam as-Suyuthi dalam <em>al-Itqan</em> sebagai pengarang kitab <em>al-Irsyad fi al-Qira'at al-'Asyr</em> (sebagian peneliti mengaitkan kitab <em>al-Irsyad</em> tersebut dengan Abu al-'Izz al-Qalanisi al-Wasithi, w. 521 H). Catatannya mengenai puluhan dialek kabilah Arab dalam Al-Qur'an dinukil as-Suyuthi dan az-Zarqani.</p>"
+  },
   "Abu Bakar an-Naisaburi": {
     "ar": "أبو بكر عبد الله بن محمد بن زياد النيسابوري",
     "w": "w. 324 H",
@@ -148,6 +158,11 @@
     "ar": "أم المؤمنين عائشة بنت أبي بكر الصديق",
     "w": "w. 58 H",
     "ket": "<p>Ummul Mukminin, istri Nabi ﷺ dan putri Abu Bakar ash-Shiddiq. Ia termasuk tokoh sahabat paling alim dalam fikih, hadits, syair Arab, dan sebab turunnya ayat, serta sering meluruskan kekeliruan riwayat dan pemahaman ayat di masanya.</p>"
+  },
+  "al-Abhari": {
+    "ar": "أبو بكر محمد بن عبد الله التميمي الأبهري المالكي",
+    "w": "w. 375 H",
+    "ket": "<p>Imam besar dan pemimpin mazhab Maliki di Baghdad pada abad keempat Hijriah, ahli fikih, ushul, dan bahasa Arab. Dalam bahasan tujuh huruf Al-Qur'an, beliau dikenal memilih pendapat kesepuluh yang memaknainya sebagai tujuh dialek kabilah Arab paling fasih.</p>"
   },
   "al-Asy'ari": {
     "ar": "أبو الحسن علي بن إسماعيل الأشعري",
@@ -249,6 +264,11 @@
     "w": "w. 879 H",
     "ket": "<p>Ulama besar abad kesembilan Hijriah yang dijuluki guru para guru dan menjadi salah seorang guru utama Imam as-Suyuthi. Ia menulis risalah perintis <em>at-Taisir fi Qawa'id 'Ilm at-Tafsir</em> mengenai batas tafsir dan takwil.</p>"
   },
+  "al-Khalil bin Ahmad": {
+    "ar": "أبو عبد الرحمن الخليل بن أحمد الفراهيدي البصري",
+    "w": "w. 170 H",
+    "ket": "<p>Imam besar bahasa Arab, ahli nahwu madrasah Bashrah, perintis ilmu 'arudh (metrum syair), dan penyusun kamus Arab pertama <em>Kitab al-'Ain</em> sekaligus guru utama Sibawaih. Dalam <em>al-Burhan</em>, az-Zarkasyi mencatat adanya riwayat yang menisbatkan kepadanya pendapat bahwa tujuh huruf bermakna tujuh qira'at.</p>"
+  },
   "al-Khathib al-Baghdadi": {
     "ar": "أبو بكر أحمد بن علي الخطيب البغدادي",
     "w": "w. 463 H",
@@ -263,6 +283,11 @@
     "ar": "شمس الدين محمد بن يوسف بن علي الكرماني",
     "w": "w. 786 H",
     "ket": "<p>Ulama besar hadits, fikih Syafi'i, dan bahasa Arab abad kedelapan Hijriah yang lama mengajar di Baghdad. Kitabnya <em>al-Kawakib ad-Darari</em> merupakan salah satu syarah awal terpenting atas <em>Shahih al-Bukhari</em> yang banyak dirujuk Ibnu Hajar dan as-Suyuthi.</p>"
+  },
+  "al-Kisa'i": {
+    "ar": "أبو الحسن علي بن حمزة الكسائي الأسدي الكوفي",
+    "w": "w. 189 H",
+    "ket": "<p>Salah seorang dari tujuh imam qira'at mutawatir (<em>Qira'at Sab'ah</em>) sekaligus imam besar nahwu madrasah Kufah, guru anak-anak Khalifah Harun ar-Rasyid. Bacaannya <em>latazulu</em> pada QS. Ibrahim 14:46 masyhur dibahas dalam <em>al-Burhan</em> dan <em>an-Nasyr</em> sebagai contoh keselarasan makna qira'at.</p>"
   },
   "al-Lihyani": {
     "ar": "أبو الحسن علي بن حازم اللحياني",
@@ -343,6 +368,11 @@
     "ar": "علي بن المديني",
     "w": "w. 234 H",
     "ket": "<p>Imam besar ilmu hadits dan 'ilal hadits, guru utama Imam al-Bukhari. Dalam cabang 'ulumul Qur'an, ia dikenal sebagai salah seorang perintis penulisan kitab khusus tentang asbabun nuzul pada abad ketiga Hijriah.</p>"
+  },
+  "'Ali Zainul 'Abidin": {
+    "ar": "أبو الحسن علي بن الحسين بن علي بن أبي طالب (زين العابدين)",
+    "w": "w. 94 H",
+    "ket": "<p>Ulama besar kalangan tabi'in di Madinah, cicit Rasulullah ﷺ dan putra al-Husain bin 'Ali, yang masyhur dengan ketinggian ilmu, ketawadhuan, dan ketekunan ibadahnya sehingga digelari <em>Zainul 'Abidin</em> (hiasan para ahli ibadah). Sebagian kitab tafsir dan qira'at mencatat nisbat bacaan <em>sakratul haqqi bil maut</em> kepada beliau.</p>"
   },
   "Aloys Sprenger": {
     "ar": "ألويس شبرنغر",
@@ -453,6 +483,11 @@
     "ar": "محمد بن جرير الطبري",
     "w": "w. 310 H",
     "ket": "<p>Imam para mufasir dan sejarawan agung, pengarang <em>Jami' al-Bayan</em> (Tafsir ath-Thabari). Ia menjadi pelopor metode tafsir riwayat yang memadukan pengarahan pendapat, tarjih, i'rab, dan penggalian hukum.</p>"
+  },
+  "ath-Thahawi": {
+    "ar": "أبو جعفر أحمد بن محمد بن سلامة الأزدي الطحاوي",
+    "w": "w. 321 H",
+    "ket": "<p>Imam besar hadits, fikih mazhab Hanafi, dan akidah Ahlussunnah asal Mesir, pengarang <em>al-'Aqidah ath-Thahawiyyah</em>, <em>Syarh Ma'ani al-Atsar</em>, dan <em>Syarh Musykil al-Atsar</em>. Dalam bahasan tujuh huruf, pendapatnya bahwa keringanan tujuh huruf turun karena darurat kesulitan dialek awal lalu terangkat setelah umat terbiasa dinukil dalam <em>al-Burhan</em> dan <em>Manahil al-'Irfan</em>.</p>"
   },
   "ath-Thayalisi": {
     "ar": "أبو داود سليمان بن داود الطيالسي البصري",
@@ -624,6 +659,11 @@
     "w": "w. 309 H",
     "ket": "<p>Sastrawan dan ulama Baghdad pada peralihan abad ketiga dan keempat Hijriah. Dalam katalog klasik, ia tercatat menyusun <em>al-Hawi fi 'Ulum al-Qur'an</em> yang menjadi salah satu jejak paling awal pemakaian istilah tersebut.</p>"
   },
+  "Ibnu an-Naqib": {
+    "ar": "جمال الدين أبو عبد الله محمد بن سليمان البلخي المقدسي المعروف بابن النقيب",
+    "w": "w. 698 H",
+    "ket": "<p>Ulama besar tafsir dan mazhab Hanafi asal Balkh yang bermukim di al-Quds dan Mesir, pengarang kitab tafsir raksasa <em>at-Tahrir wa at-Tahbir</em>. Melalui pengantar tafsirnya yang menukil Ibnu Abi al-Fadhl al-Mursi, Imam as-Suyuthi berhasil melestarikan rincian tiga puluh lima pendapat Ibnu Hibban tentang makna tujuh huruf Al-Qur'an dalam <em>al-Itqan</em>.</p>"
+  },
   "Ibnu ash-Shabbagh": {
     "ar": "أبو نصر عبد السيد بن محمد بن الصباغ الشافعي",
     "w": "w. 477 H",
@@ -669,6 +709,11 @@
     "w": "w. 808 H",
     "ket": "<p>Sejarawan, hakim mazhab Maliki, dan pemikir peradaban besar asal Tunisia, pengarang <em>al-Muqaddimah</em> yang memuat peta perkembangan berbagai disiplin ilmu Islam, termasuk sejarah lahirnya ilmu ushul fikih.</p>"
   },
+  "Ibnu Malik": {
+    "ar": "جمال الدين محمد بن عبد الله بن مالك الطائي الجياني",
+    "w": "w. 672 H",
+    "ket": "<p>Imam besar ilmu nahwu dan bahasa Arab asal Jaén, Andalusia, yang lama mengajar di Damaskus, pengarang nazham monumental <em>Alfiyyah Ibnu Malik</em>. Keterangannya bahwa Al-Qur'an turun dengan bahasa penduduk Hijaz kecuali sebagian kecil yang mengikuti dialek Bani Tamim dinukil oleh az-Zarkasyi dalam <em>al-Burhan</em> dan as-Suyuthi dalam <em>al-Itqan</em>.</p>"
+  },
   "Ibnu Mardawaih": {
     "ar": "أبو بكر أحمد بن موسى بن مردويه الأصبهاني",
     "w": "w. 410 H",
@@ -678,6 +723,11 @@
     "ar": "عبد الله بن مسعود",
     "w": "w. 32 H",
     "ket": "<p>Sahabat senior, ahli qira'at, dan pakar tafsir-fikih terkemuka di Kufah. Nabi ﷺ menganjurkan umat mengambil bacaan Al-Qur'an darinya; sejumlah riwayat qira'ah syadzdzah dan tafsiriyah dinisbatkan kepada mushaf pribadinya sebelum penyatuan mushaf Utsmani.</p>"
+  },
+  "Ibnu Mujahid": {
+    "ar": "أبو بكر أحمد بن موسى بن العباس بن مجاهد البغدادي",
+    "w": "w. 324 H",
+    "ket": "<p>Imam besar ilmu qira'at asal Baghdad yang menyusun kitab masyhur <em>as-Sab'ah fi al-Qira'at</em> pada awal abad keempat Hijriah. Dialah tokoh pertama yang membatasi himpunan qira'at dalam satu kitab pada tujuh imam terkenal dari lima kota besar Islam, yang kemudian secara keliru kerap disamakan oleh orang awam dengan tujuh huruf (<em>al-ahruf as-sab'ah</em>).</p>"
   },
   "Ibnu Qutaibah": {
     "ar": "أبو محمد عبد الله بن مسلم بن قتيبة الدينوري",
@@ -698,6 +748,11 @@
     "ar": "عبد الله بن أم مكتوم القرشي العامري",
     "w": "w. 15 H",
     "ket": "<p>Sahabat mulia yang tunanetra, muazin Rasulullah ﷺ di Madinah, dan termasuk generasi awal Muhajirin yang mengajarkan Al-Qur'an di Madinah. Keluhannya tentang keterbatasan fisik saat turun QS. an-Nisa' 4:95 melatarbelakangi turunnya pengecualian <em>ghairu ulidh dharar</em> sekaligus QS. at-Taubah 9:91.</p>"
+  },
+  "Ibnu Wahb": {
+    "ar": "أبو محمد عبد الله بن وهب بن مسلم القرشي المصري",
+    "w": "w. 197 H",
+    "ket": "<p>Imam besar ahli hadits, fikih Maliki, dan tafsir asal Mesir yang dikenal sebagai murid paling dekat Imam Malik selama dua puluh tahun, penyusun kitab <em>al-Jami'</em>. Namanya dinukil dalam <em>al-Burhan</em> dan <em>al-Itqan</em> sebagai salah seorang imam ahli fikih dan hadits yang memaknai tujuh huruf sebagai tujuh lafaz sinonim.</p>"
   },
   "Ibnul Hajib": {
     "ar": "جمال الدين عثمان بن عمر ابن الحاجب",
@@ -778,6 +833,11 @@
     "ar": "محمود أبو دقيقة",
     "w": "w. 1359 H",
     "ket": "<p>Ulama besar al-Azhar dan guru besar Fakultas Ushuluddin pada paruh pertama abad ke-20 M. Beliau menyusun diktat 'ulumul Qur'an bagi mahasiswa spesialisasi Dakwah dan Irsyad yang menjadi rintisan kurikulum modern.</p>"
+  },
+  "Mahmud bin Hamzah al-Kirmani": {
+    "ar": "تاج القراء أبو القاسم محمود بن حمزة الكرماني",
+    "w": "w. ±505 H",
+    "ket": "<p>Ulama besar qira'at, tafsir, dan bahasa Arab abad kelima Hijriah asal Kirman yang bergelar <em>Tajul Qurra'</em>, pengarang <em>al-Burhan fi Taujih Mutasyabih al-Qur'an</em> dan <em>Ghara'ib at-Tafsir</em> (berbeda dari Syamsuddin al-Kirmani, w. 786 H, pensyarah <em>Shahih al-Bukhari</em>). Pembagiannya atas <em>ikhtilaf tanaqudh</em> dan <em>ikhtilaf talazum</em> pada QS. an-Nisa' 4:82 dinukil as-Suyuthi dalam <em>al-Itqan</em>.</p>"
   },
   "Makki bin Abi Thalib": {
     "ar": "أبو محمد مكي بن أبي طالب القيسي القرطبي",
@@ -958,6 +1018,11 @@
     "ar": "طاهر بن صالح الجزائري",
     "w": "w. 1338 H",
     "ket": "<p>Ulama pembaru dan ahli bahasa asal Damaskus keturunan Aljazair. Pelopor kebangkitan penulisan 'ulumul Qur'an abad ke-14 H melalui kitab <em>at-Tibyan li Ba'dh al-Mabahits al-Muta'alliqah bi al-Qur'an</em>.</p>"
+  },
+  "Thalhah bin Musharrif": {
+    "ar": "أبو محمد طلحة بن مصرف اليامي الكوفي",
+    "w": "w. 112 H",
+    "ket": "<p>Imam ahli qira'at, penghafal hadits tepercaya, dan tabi'in terkemuka di Kufah yang dijuluki <em>Sayyid al-Qurra'</em> di masanya. Ia menjadi salah seorang perawi qira'at <em>syadzdzah</em> pada QS. Qaf 50:19 (<em>sakratul haqqi bil maut</em>) yang disebut dalam kitab-kitab qira'at dan tafsir klasik.</p>"
   },
   "Thanthawi Jauhari": {
     "ar": "طنطاوي جوهري",
