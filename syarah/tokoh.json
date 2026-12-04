@@ -329,6 +329,11 @@
     "w": "w. 756 H",
     "ket": "<p>Ulama besar ilmu kalam Asy'ari, ushul fikih, dan bahasa Arab bermazhab Syafi'i asal Ij (Persia), pengarang kitab monumental <em>al-Mawaqif</em>, <em>Syarh Mukhtashar Ibnil Hajib</em>, serta matan ringkas masyhur <em>al-'Aqa'id al-'Adhudiyyah</em> yang menjadi poros catatan pinggir Syaikh Muhammad 'Abduh.</p>"
   },
+  "'Adi bin Hatim": {
+    "ar": "أبو طريف عدي بن حاتم الطائي",
+    "w": "w. 68 H",
+    "ket": "<p>Sahabat mulia dan pemuka kabilah Thayyi', putra tokoh dermawan Arab Hatim ath-Tha'i, yang memeluk Islam pada tahun ke-9 Hijriah setelah sebelumnya memeluk agama Nasrani. Melalui dialog terkenalnya bersama Rasulullah ﷺ yang diriwayatkan Imam at-Tirmidzi, terjawab makna QS. at-Taubah 9:31 bahwa menjadikan rahib dan pendeta sebagai tuhan berarti menaati mereka dalam menghalalkan yang diharamkan Allah dan mengharamkan yang dihalalkan-Nya.</p>"
+  },
   "adz-Dzahabi": {
     "ar": "شمس الدين محمد بن أحمد بن عثمان الذهبي",
     "w": "w. 748 H",
@@ -398,6 +403,11 @@
     "ar": "البراء بن عازب الأنصاري",
     "w": "w. 72 H",
     "ket": "<p>Sahabat mulia dari kalangan Anshar yang ikut serta dalam banyak peperangan bersama Nabi ﷺ sejak Perang Khandaq dan kemudian menetap di Kufah. Ia terkenal meriwayatkan hadits <em>Muttafaq 'alaih</em> bahwa ayat terakhir turun ialah ayat <em>kalalah</em> (QS. 4:176) dan surah terakhir ialah Surah Bara'ah.</p>"
+  },
+  "al-Barizi": {
+    "ar": "شرف الدين أبو القاسم هبة الله بن عبد الرحيم البارزي الجهني الحموي",
+    "w": "w. 738 H",
+    "ket": "<p>Ulama besar fikih mazhab Syafi'i, hakim agung (<em>Qadhi al-Qudhat</em>) di Hamah (Suriah), ahli hadits, dan mufasir terkemuka, pengarang <em>Anwar at-Tahshil fi Asrar at-Tanzil</em> dan <em>Taisir al-Fatawa</em>. Telaah kebahasaannya tentang pilihan kata <em>tatlu</em> yang lebih ringan daripada <em>taqra'</em> pada QS. al-'Ankabut 29:48 dinukil as-Suyuthi dalam <em>al-Itqan</em>.</p>"
   },
   "al-Bazzar": {
     "ar": "أبو بكر أحمد بن عمرو البزار البصري",
@@ -1074,6 +1084,11 @@
     "w": "w. 309 H",
     "ket": "<p>Sastrawan dan ulama Baghdad pada peralihan abad ketiga dan keempat Hijriah. Dalam katalog klasik, ia tercatat menyusun <em>al-Hawi fi 'Ulum al-Qur'an</em> yang menjadi salah satu jejak paling awal pemakaian istilah tersebut.</p>"
   },
+  "Ibnu al-Muqaffa'": {
+    "ar": "أبو محمد عبد الله بن المقفع (روزبه بن داذويه)",
+    "w": "w. 142 H",
+    "ket": "<p>Sastrawan besar, penulis prosa Arab klasik, dan penerjemah asal Persia pada masa awal Dinasti 'Abbasiyah yang masyhur lewat kitab <em>Kalilah wa Dimnah</em> serta <em>al-Adab al-Kabir</em>. Namanya kerap dikaitkan dalam riwayat sastra dengan kisah percobaan menandingi Al-Qur'an, meski az-Zarkasyi dalam <em>al-Burhan</em> menegaskan ia sebenarnya hanya menyusun kata-kata hikmah.</p>"
+  },
   "Ibnu an-Naqib": {
     "ar": "جمال الدين أبو عبد الله محمد بن سليمان البلخي المقدسي المعروف بابن النقيب",
     "w": "w. 698 H",
@@ -1193,6 +1208,16 @@
     "ar": "أبو جعفر محمد بن سعدان الضرير الكوفي",
     "w": "w. 231 H",
     "ket": "<p>Ahli nahwu madrasah Kufah dan pakar qira'at abad ketiga Hijriah. Dalam bahasan tujuh huruf Al-Qur'an, namanya masyhur dinukil az-Zarkasyi dan as-Suyuthi sebagai pengusung pendapat pertama yang menyatakan makna hadits tujuh huruf tergolong <em>musykil</em> dan tidak dapat dipastikan maknanya.</p>"
+  },
+  "Ibnu Sina": {
+    "ar": "أبو علي الحسين بن عبد الله بن سينا",
+    "w": "w. 428 H",
+    "ket": "<p>Filsuf, dokter, dan ilmuwan serba bisa terkemuka asal Bukhara yang dijuluki <em>asy-Syaikh ar-Ra'is</em>, pengarang <em>al-Qanun fi ath-Thibb</em> dan <em>asy-Syifa'</em>. Pandangannya yang cenderung memaknai hari kebangkitan secara ruhani semata dibantah tegas oleh Imam al-Ghazali dalam <em>Tahafut al-Falasifah</em> atas dasar dalil Al-Qur'an tentang kebangkitan jasmani.</p>"
+  },
+  "Ibnu Sinan al-Khafaji": {
+    "ar": "أبو محمد عبد الله بن محمد بن سعيد بن سنان الخفاجي الحلبي",
+    "w": "w. 466 H",
+    "ket": "<p>Sastrawan, penyair, dan ahli balaghah besar abad kelima Hijriah asal Aleppo (Halab), murid penyair Abu al-'Ala' al-Ma'arri. Karyanya yang termasyhur, <em>Sirr al-Fashahah</em>, menjadi rujukan penting dalam kritik sastra Arab dan dinukil az-Zarkasyi dalam <em>al-Burhan</em> ketika membenarkan pandangan al-Jahizh tentang bukti akal pada QS. al-Ma'idah 5:75.</p>"
   },
   "Ibnu Taimiyah": {
     "ar": "تقي الدين أحمد بن عبد الحليم ابن تيمية",
@@ -1364,6 +1389,11 @@
     "w": "w. 37 H",
     "ket": "<p>Sahabat mulia dari kalangan Anshar yang digelari <em>Dzusy Syahadatain</em> karena Rasulullah ﷺ menjadikan kesaksiannya bernilai setara kesaksian dua orang. Dalam <em>Shahih al-Bukhari</em>, pada beliaulah ditemukan catatan tertulis QS. al-Ahzab 33:23 saat penyalinan mushaf masa 'Utsman.</p>"
   },
+  "Konstantinus I": {
+    "ar": "قسطنطين الأول (الإمبراطور الروماني)",
+    "w": "w. 337 M",
+    "ket": "<p>Kaisar Romawi (memerintah 306–337 M) yang mengesahkan agama Kristen melalui Dekrit Milan (313 M) dan memprakarsai Konsili Nicea (325 M) yang membakukan rumusan akidah Trinitas resmi kekaisaran. Az-Zarqani menyebut zamannya sebagai titik awal masuknya corak kuil penyembahan berhala kuno ke dalam gereja.</p>"
+  },
   "Mahmud Abu Daqiqah": {
     "ar": "محمود أبو دقيقة",
     "w": "w. 1359 H",
@@ -1524,6 +1554,11 @@
     "w": "w. 716 H",
     "ket": "<p>Ulama besar mazhab Hanbali asal Irak yang ahli dalam ushul fikih, tafsir, dan ilmu debat. Karyanya <em>al-'Alam al-Jadzal fi 'Ilm al-Jadal</em> menjadi rujukan perintis tentang seni berargumen dalam Al-Qur'an yang disebut az-Zarkasyi dan as-Suyuthi pada pembukaan bab <em>Jadal al-Qur'an</em>.</p>"
   },
+  "Philippe Pétain": {
+    "ar": "فيليب بيتان",
+    "w": "w. 1951 M",
+    "ket": "<p>Marsekal dan pemimpin pemerintahan Prancis (rezim Vichy, 1940–1944) sesudah kekalahan Prancis dari Jerman pada Juni 1940 dalam Perang Dunia II. Pidato radionya pada 20 Juni 1940 yang menuding semangat pemujaan kesenangan sebagai pangkal keruntuhan Prancis dirujuk az-Zarqani pada bukti keenam sisi kemukjizatan hidayah Al-Qur'an.</p>"
+  },
   "Plato": {
     "ar": "أفلاطون",
     "w": "w. ±347 SM",
@@ -1538,6 +1573,11 @@
     "ar": "قتادة بن دعامة السدوسي",
     "w": "w. 118 H",
     "ket": "<p>Tabi'in besar dari Bashrah yang terkenal luar biasa kuat hafalannya meski tunanetra. Beliau banyak meriwayatkan tafsir Al-Qur'an, <em>asbabun nuzul</em>, dan <em>nasikh-mansukh</em> dari para ulama tabi'in senior.</p>"
+  },
+  "Rabbi Gershom": {
+    "ar": "الحاخام غرشوم بن يهوذا (غرشون)",
+    "w": "w. ±1040 M",
+    "ket": "<p>Rabi dan ahli hukum agama Yahudi Ashkenazi terkemuka asal Metz yang mengajar di Mainz, Jerman, dan dijuluki <em>Me'or ha-Golah</em> (Cahaya Diaspora). Sekitar tahun 1000 M ia mengeluarkan maklumat (<em>Takkanot Rabbenu Gershom</em>) yang melarang poligami di kalangan Yahudi Eropa; namanya ditulis az-Zarqani sebagai al-Hakham Ghirsyun.</p>"
   },
   "Rabi'ah bin Abi 'Abdurrahman": {
     "ar": "أبو عثمان ربيعة بن أبي عبد الرحمن فروخ التيمي (ربيعة الرأي)",
