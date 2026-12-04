@@ -1,4 +1,4 @@
-# Aturan Wajib Proyek Syarah *Manahil al-'Irfan* (`C:\DATA\Codes\manahil`, repo `udox14/manahil`)
+# Aturan Wajib Proyek Syarah *Manahil al-'Irfan* (`C:\DATA\manahil`, repo `udox14/manahil`)
 
 Aturan ini melengkapi `PANDUAN.md` dan `PROGRES.md` (ketiganya wajib dibaca di awal sesi). Jangan membaca `data.json`, `sumber/*.txt` utuh, atau HTML di `dist/` secara langsung. Gunakan `ambil.py` dan `cari.py`.
 

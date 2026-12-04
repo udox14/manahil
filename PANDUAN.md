@@ -16,7 +16,7 @@ Watak kitabnya: **argumentatif ala Azhar**. Az-Zarqani menyusun klaim, dalil, ba
 
 Pembaca sasaran: guru dan siswa MA, santri, dan pembaca umum yang serius. Dikerjakan unit demi unit, lintas chat.
 
-## 2. Isi folder `C:\DATA\Codes\manahil`
+## 2. Isi folder `C:\DATA\manahil`
 
 | File | Fungsi | Diubah? |
 |---|---|---|
