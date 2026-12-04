@@ -1,7 +1,7 @@
 # PROGRES Syarah *Manahil al-'Irfan*
 
 <!-- OTOMATIS:MULAI -->
-_Diperbarui build.py, 2026-12-04 18:48 WIB_
+_Diperbarui build.py, 2026-12-04 18:52 WIB_
 
 - Unit berterjemah: **76 / 494** · bersyarah: **76**
 - Hasyiyah az-Zarqani: 99 · takhrij riwayat tercatat: 128
