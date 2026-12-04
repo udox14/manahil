@@ -524,7 +524,9 @@ dialog.fndlg::backdrop{background:rgba(18,12,14,.52);backdrop-filter:blur(2px);-
 .matan p.syi,.pair-ar p.syi{text-align:center;color:var(--ink-2)}
 .matan .q,.pair-ar .q{font-family:"Amiri Quran",var(--f-ar);color:var(--q)}
 .ay{font-family:"Amiri Quran",var(--f-ar);font-size:1.3em;line-height:2.1;color:var(--q);direction:rtl;unicode-bidi:isolate}
-p.ayb{direction:rtl;text-align:right;margin:.8em 0 .3em}
+p.ayb{direction:rtl;text-align:right;margin:.9em 0 .9em;padding:10px 16px;background:color-mix(in srgb,var(--q) 6%,var(--surface));border-right:3px solid color-mix(in srgb,var(--q) 45%,var(--line));border-radius:8px 0 0 8px}
+.khead .pd{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--line);margin-right:6px;vertical-align:1px}
+.khead .pd.ok{background:var(--good)}
 .qayd{border:1px solid var(--line);border-radius:12px;background:var(--surface);padding:14px 16px;margin:1.1em 0}
 .qayd .qd-def{font-family:var(--f-ar);font-size:1.35em;line-height:2;direction:rtl;text-align:right;margin:0 0 8px;color:var(--ink)}
 .qayd ol{margin:0;padding-left:1.3em}.qayd li{margin:.45em 0}

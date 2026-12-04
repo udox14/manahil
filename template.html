@@ -132,7 +132,7 @@ const toc=$('toc'),hitsEl=$('hits');
 const chev='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M9 6l6 6-6 6"/></svg>';
 function uItem(u){
   const txt=u.title?`<span>${esc(u.title)}</span>`:`<span class="tar" lang="ar">${esc(u.tar)}</span>`;
-  return `<li><a href="#${u.id}" data-key="${u.id}"><span class="sl">${esc(u.id.slice(3))}</span>${txt}<span class="pd${hasSyarah(u)?' ok':''}" title="${hasSyarah(u)?'Syarah tersedia':'Syarah menyusul'}"></span></a></li>`;
+  return `<li><a href="#${u.id}" data-key="${u.id}" data-own="1"><span class="sl">${esc(u.id.slice(3))}</span>${txt}<span class="pd${hasSyarah(u)?' ok':''}" title="${hasSyarah(u)?'Syarah tersedia':'Syarah menyusul'}"></span></a></li>`;
 }
 let th=(BUKU&&BUKU.pengantar)?`<div class="kit"><div class="kit-h"><a href="#pengantar" data-key="pengantar"><span class="kid">Pengantar Buku</span><span class="kn">az-Zarqani dan kitabnya</span></a></div></div>`:'',lastRb=-1;
 KITAB.forEach((k,ki)=>{
@@ -146,11 +146,23 @@ function buildKit(ki){
   const k=KITAB[ki],box=toc.querySelector(`.kit-b[data-k="${ki}"]`);if(!box)return;
   const by={};k.u.forEach(u=>{const h=u.hp==null?'x':u.hp;(by[h]=by[h]||[]).push(u);});
   let h='';
-  if(by.x)h+=`<div class="kgroup open" id="kg${ki}-x"><div class="khead"><a href="#${by.x[0].id}" data-key="${by.x[0].id}"><span class="kid">Pembuka</span></a><button class="ktog" data-g="${ki}-x">${chev}</button></div><ul class="slist">${by.x.map(uItem).join('')}</ul></div>`;
+  if(by.x){
+    if(by.x.length===1){
+      const u=by.x[0];
+      h+=`<div class="kgroup" id="kg${ki}-x"><div class="khead"><a href="#${u.id}" data-key="${u.id}" data-own="1">${u.title?`<span class="kid">${esc(u.title)}</span>`:`<span class="kar" lang="ar">${esc(u.tar)}</span>`}<span class="kn"><span class="pd${hasSyarah(u)?' ok':''}" title="${hasSyarah(u)?'Syarah tersedia':'Syarah menyusul'}"></span>${esc(u.id.slice(3))}</span></a></div></div>`;
+    }else{
+      h+=`<div class="kgroup open" id="kg${ki}-x"><div class="khead"><a href="#${by.x[0].id}" data-key="${by.x[0].id}"><span class="kid">Pembuka</span><span class="kn">${by.x.length} bahasan</span></a><button class="ktog" data-g="${ki}-x">${chev}</button></div><ul class="slist">${by.x.map(uItem).join('')}</ul></div>`;
+    }
+  }
   k.heads.forEach(hd=>{
     const us=by[hd.i]||[];
+    if(us.length===1){
+      const u=us[0],lbl=u.title||hd.id||'';
+      h+=`<div class="kgroup" id="kg${ki}-${hd.i}"><div class="khead lv${hd.lv}"><a href="#${u.id}" data-key="${u.id}" data-own="1"><span class="kar" lang="ar">${esc(hd.ar)}</span>${lbl?`<span class="kid">${esc(lbl)}</span>`:''}<span class="kn"><span class="pd${hasSyarah(u)?' ok':''}" title="${hasSyarah(u)?'Syarah tersedia':'Syarah menyusul'}"></span>${esc(u.id.slice(3))}</span></a></div></div>`;
+      return;
+    }
     const first=us[0]||k.u.find(u=>u.hp!=null&&u.hp>hd.i);
-    h+=`<div class="kgroup" id="kg${ki}-${hd.i}"><div class="khead lv${hd.lv}"><a href="#${first?first.id:'k'+k.kn}" data-key="${first?first.id:'k'+k.kn}"><span class="kar" lang="ar">${esc(hd.ar)}</span>${hd.id?`<span class="kid">${esc(hd.id)}</span>`:''}<span class="kn">${us.length?us.length+' bahasan':''}</span></a>${us.length?`<button class="ktog" aria-label="Buka-tutup" data-g="${ki}-${hd.i}">${chev}</button>`:''}</div>${us.length?`<ul class="slist">${us.map(uItem).join('')}</ul>`:''}</div>`;
+    h+=`<div class="kgroup" id="kg${ki}-${hd.i}"><div class="khead lv${hd.lv}"><a href="#${first?first.id:'k'+k.kn}" data-key="${first?first.id:'k'+k.kn}"><span class="kar" lang="ar">${esc(hd.ar)}</span>${hd.id?`<span class="kid">${esc(hd.id)}</span>`:''}<span class="kn">${us.length>1?us.length+' bahasan':''}</span></a>${us.length>1?`<button class="ktog" aria-label="Buka-tutup" data-g="${ki}-${hd.i}">${chev}</button>`:''}</div>${us.length>1?`<ul class="slist">${us.map(uItem).join('')}</ul>`:''}</div>`;
   });
   box.innerHTML=h;
 }
@@ -243,7 +255,7 @@ function render(i,push){
       (()=>{let s='';const by={};k.u.forEach(u=>{const hh=u.hp==null?'x':u.hp;(by[hh]=by[hh]||[]).push(u);});
         const li=u=>`<li class="un"><a href="#${u.id}" data-key="${u.id}"><span class="uid">${u.id.slice(3)}</span>${u.title?`<span class="tid">${esc(u.title)}</span>`:`<span class="tar" lang="ar">${esc(u.tar)}</span>`}</a></li>`;
         (by.x||[]).forEach(u=>s+=li(u));
-        k.heads.forEach(hd=>{const us=by[hd.i]||[];const first=us[0]||k.u.find(u=>u.hp!=null&&u.hp>hd.i);const key=first?first.id:'k'+k.kn;s+=`<li class="lv${hd.lv}"><a href="#${key}" data-key="${key}"><span class="htxt"><span class="tar" lang="ar">${esc(hd.ar)}</span>${hd.id?`<span class="tid">${esc(hd.id)}</span>`:''}</span>${us.length?`<span class="cnt">${us.length}</span>`:''}</a></li>`;});
+        k.heads.forEach(hd=>{const us=by[hd.i]||[];const first=us[0]||k.u.find(u=>u.hp!=null&&u.hp>hd.i);const key=first?first.id:'k'+k.kn;const sub=hd.id||(us.length===1&&us[0].title?us[0].title:'');s+=`<li class="lv${hd.lv}"><a href="#${key}" data-key="${key}"><span class="htxt"><span class="tar" lang="ar">${esc(hd.ar)}</span>${sub?`<span class="tid">${esc(sub)}</span>`:''}</span>${us.length>1?`<span class="cnt">${us.length}</span>`:''}</a></li>`;});
         return s;})()+`</ul></section>`+
       pr('p-ex','Peta Besar Mabhats',k.viz)+pr('p-ex','Perbandingan dengan al-Itqan dan al-Burhan',k.banding)+pr('p-ex p-ks','Kesimpulan Mabhats',k.ks)+pr('p-ex','Latihan Soal',k.ls)+`</article>`;
     crumb=`<b>${esc(k.id)}</b>`;
@@ -281,7 +293,7 @@ function render(i,push){
   toc.querySelectorAll('.cur').forEach(a=>a.classList.remove('cur'));
   if(x.t!=='b')openKit(x.k);
   if(x.t==='u'){const u=k.u[x.u];const g=$('kg'+x.k+'-'+(u.hp==null?'x':u.hp));if(g)g.classList.add('open');}
-  const link=toc.querySelector(`a[data-key="${x.key}"]`);
+  const link=toc.querySelector(`a[data-key="${x.key}"][data-own]`)||toc.querySelector(`a[data-key="${x.key}"]`);
   if(link){link.classList.add('cur');const rr=link.getBoundingClientRect(),tr=toc.getBoundingClientRect();if(rr.top<tr.top+40||rr.bottom>tr.bottom-20)toc.scrollTop+=rr.top-tr.top-tr.height/3;}
   if(push!==false){try{history.replaceState(null,'','#'+x.key)}catch(e){location.hash=x.key}}
   store.set(SK+'pos',x.key);window.scrollTo(0,0);

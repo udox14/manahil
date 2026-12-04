@@ -20,7 +20,7 @@ Aturan ini melengkapi `PANDUAN.md` dan `PROGRES.md` (ketiganya wajib dibaca di a
 
 ## 4. Kutipan dan ayat
 - Kotak kutipan Arab `<figure class="dalil">` **hanya dari al-Itqan atau al-Burhan** (`sumber/`), disalin dari `cari.py … --baris`, diuji `cari.py cek …`, dengan `<cite>` yang cocok (±1 halaman). **Dilarang** mengutip pengantar atau catatan muhaqqiq modern.
-- Ayat di syarah **selalu** `<span class="ay" data-r="s:a">﴿…﴾</span>`, teks dari `cari.py ayat s:a`.
+- Ayat di syarah **selalu** `<span class="ay" data-r="s:a">﴿…﴾</span>`, teks (utuh atau penggalan berurutan) dari `cari.py ayat s:a`. Ayat panjang (≥ 5 kata Arab) **wajib di baris tersendiri** `<p class="ayb"><span class="ay" data-r="s:a">﴿…﴾</span></p>` (jangan digabung inline di tengah paragraf Indonesia).
 - Rujukan lain: parafrase Indonesia dengan atribusi, tanpa kutipan Arab dan tanpa nomor halaman.
 
 ## 5. Visual

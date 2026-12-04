@@ -1,6 +1,6 @@
 # PANDUAN Syarah *Manahil al-'Irfan fi 'Ulum al-Qur'an*
 
-> **Status: DRAF (2026-12-04).** Akan **dikunci** setelah sampel pertama (`05-002` dan `14-005`) disetujui Udox. Sesudah dikunci, panduan ini, `AGENTS.md`, dan `AMBANG` di `cek_mutu.py` hanya diubah atas permintaan Udox.
+> **Status: DIKUNCI (v1.0, 2026-12-04)** setelah sampel pertama (`05-002` dan `14-005`) disetujui Udox. Panduan ini, `AGENTS.md`, dan `AMBANG` di `cek_mutu.py` hanya diubah atas permintaan Udox.
 
 ## 1. Tujuan
 
@@ -163,8 +163,8 @@ Ketentuan umum:
 <div class="nk-g"><div><small>Diklaim mansukh</small><span class="ay" data-r="2:180">﴿…﴾</span></div><div><small>Diklaim nasikh</small><span class="ay" data-r="4:11">﴿…﴾</span></div></div>
 <p>…alasan az-Zarqani dan pendapat lain…</p></div>
 ```
-**Ayat di syarah**: selalu disalin dari `python3 cari.py ayat s:a`:
-`<span class="ay" data-r="2:281">﴿…﴾</span>`. Ayat sebaris tersendiri: `<p class="ayb"><span class="ay" …>…</span></p>`. `cek_mutu` mencocokkan teksnya dengan `sumber/quran.json`. Ayat **tanpa** `data-r` ditolak.
+**Ayat di syarah**: selalu disalin (utuh atau penggalan berurutan) dari `python3 cari.py ayat s:a`:
+`<span class="ay" data-r="2:281">﴿…﴾</span>`. Ayat panjang (**≥ 5 kata Arab**) **wajib diletakkan di baris tersendiri**: `<p class="ayb"><span class="ay" data-r="…">﴿…﴾</span></p>` (jangan digabung inline di tengah paragraf Indonesia). `cek_mutu` mencocokkan teksnya dengan `sumber/quran.json` dan menolak ayat tanpa `data-r` maupun ayat panjang yang masih inline.
 
 **Takhrij riwayat (`tk`)**: kode derajat `sh` shahih · `hs` hasan · `df` dha'if · `mw` maudhu' · `la` tidak ditemukan asalnya · `mq` mauquf (ucapan sahabat) · `mqt` maqthu' (ucapan tabi'in) · `tq` hanya menyebut sumber. **Jangan mengarang derajat.** Dasarnya penilaian ulama hadits yang dikenal: al-Bukhari/Muslim (shahih), at-Tirmidzi, al-Hakim dengan catatan adz-Dzahabi, Ibnu Hajar, as-Suyuthi dalam *Lubab an-Nuqul*, al-Albani. Bila tidak yakin, pakai `tq` dan jelaskan di `kr`. Az-Zarqani sendiri kadang menilai riwayat. Bila penilaiannya berbeda dengan ulama hadits, sebutkan keduanya.
 
@@ -273,14 +273,14 @@ Tip: gunakan `path` dengan kurva `Q`/`C` untuk lengan, aliran, gelombang. Gunaka
 - [ ] `git add -A && git commit && git push`
 - [ ] Lapor ke Udox
 
-## 13. Keputusan (DRAF, dikunci setelah sampel)
+## 13. Keputusan (DIKUNCI v1.0, 2026-12-04)
 
 1. Sumber matan: export Syamilah cet. ke-3 Isa al-Babi al-Halabi (dari Udox, 2026-12-03). Hasyiyah az-Zarqani tampil sebagai popup.
 2. Unit: sub-bagian digabung sampai ±5.000 huruf (maks ±9.000) → 213 unit + muqaddimah.
 3. Harakat Opsi B (sebagian), seperti Ihya.
 4. Jenis: ta'rif / khilaf / tarikh / syubhat / bayan. Tanpa tier A/B/C.
 5. Pembanding yang boleh dikutip Arab: al-Itqan dan al-Burhan saja.
-6. Ayat di syarah: rasm Utsmani dari `sumber/quran.json`, wajib `data-r`.
+6. Ayat di syarah: rasm Utsmani dari `sumber/quran.json`, wajib `data-r`; ayat panjang (≥ 5 kata Arab) wajib di baris tersendiri `<p class="ayb">`.
 7. SVG kreatif dengan katalog bentuk dan aturan keragaman (§10).
-8. Tema: **Nila Azhar + Tembaga** (`--accent:#22407A`, `--gold:#9A5B22`), terang dan gelap. Bisa diganti sebelum dikunci.
-9. 2 jilid HTML mengikuti 2 juz cetakan (estimasi 4–6 MB/jilid saat penuh, aman di bawah 10 MB).
+8. Tema: **Nila Azhar + Tembaga** (`--accent:#22407A`, `--gold:#9A5B22`), terang dan gelap.
+9. 2 jilid HTML mengikuti 2 juz cetakan (estimasi 4–6 MB/jilid saat penuh, aman di bawah 10 MB). Sub daftar isi yang hanya memuat 1 bahasan tampil langsung tanpa sub-grup lipat.

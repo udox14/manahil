@@ -30,7 +30,7 @@ import alat
 ROOT = pathlib.Path(__file__).resolve().parent
 SY = ROOT / "syarah"
 
-# ------------------------------------------------------------------ AMBANG (DRAF — dikunci setelah sampel disetujui)
+# ------------------------------------------------------------------ AMBANG (DIKUNCI v1.0 — 2026-12-04)
 AMBANG = {
     #             ex: rasio x L, min, plafon | h4 dasar + L/per | viz bila L>= | tbl bila L>= | nt .kr min | is min, rasio | cards
     "ta'rif":  dict(ex_r=0.90, ex_min=2400, ex_cap=12000, h4_base=3, h4_per=2000, viz_L=2500, tbl_L=1500, kr_nt=1, is_min=500, is_r=0.10, cards=True),
@@ -237,6 +237,11 @@ def cek_ayat(uid, f, h, bad):
         elif r < 0.9: bad('AYAT MISMATCH', '%s: %s rasio %.2f — salin dari cari.py ayat %s' % (f, m.group(1), r, m.group(1)))
     if re.search(r'﴿', re.sub(r'<span class="ay"[^>]*>.*?</span>', '', h, flags=re.S)):
         bad('AYAT TANPA REF', '%s: ayat ﴿…﴾ di syarah wajib <span class="ay" data-r="s:a">' % f)
+    for pm in re.finditer(r'<p(?:\s+class="([^"]*)")?[^>]*>(.*?)</p>', h, re.S):
+        if pm.group(1) == 'ayb': continue
+        for am in re.finditer(r'<span class="ay" data-r="([^"]+)">(.*?)</span>', pm.group(2), re.S):
+            if len(alat.words(re.sub(r'<[^>]+>', '', am.group(2)))) >= 5:
+                bad('AYAT INLINE', '%s: ayat %s (>= 5 kata) wajib baris tersendiri <p class="ayb">' % (f, am.group(1)))
 
 
 def cek_dalil(uid, f, h, bad):
@@ -354,7 +359,9 @@ def check_unit(uid, S):
     if jn == 'khilaf':
         if 'class="tbl cmp"' not in allh: bad('NO CMP', 'jenis khilaf wajib tabel pendapat <div class="tbl cmp">')
         if 'class="tarjih"' not in ex: bad('NO TARJIH', 'jenis khilaf wajib <div class="tarjih">')
-    nsy = len(re.findall(r'<p class="sh">[^<]*شبه', u['mt']))
+    sh_sy = re.findall(r'<p class="sh">([^<]*شبه[^<]*)</p>', u['mt'])
+    sh_single = [x for x in sh_sy if 'شبهات' not in x]
+    nsy = len(sh_single) if sh_single else len(sh_sy)
     if jn == 'syubhat' or nsy:
         need_sy = max(1, nsy) if jn == 'syubhat' else nsy
         have = ex.count('<div class="syubhat">')

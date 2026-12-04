@@ -1,7 +1,7 @@
 # PROGRES Syarah *Manahil al-'Irfan*
 
 <!-- OTOMATIS:MULAI -->
-_Diperbarui build.py, 2026-12-04 15:08 WIB_
+_Diperbarui build.py, 2026-12-04 15:25 WIB_
 
 - Unit berterjemah: **2 / 213** · bersyarah: **2**
 - Hasyiyah az-Zarqani: 99 · takhrij riwayat tercatat: 6
@@ -10,8 +10,10 @@ _Diperbarui build.py, 2026-12-04 15:08 WIB_
 
 ## Langkah berikutnya
 
-1. **Sampel pertama** (selesai, menunggu tinjauan Udox): `05-002` (faedah asbabun nuzul, `jn=bayan`, visual `radial`) dan `14-005` (syubhat pengingkar naskh secara akal, `jn=syubhat`, 4 kartu `.syubhat`, visual `perisai`), plus `syarah/tokoh.json` awal (21 tokoh). Setelah Udox setuju: kalibrasi `AMBANG` dan regex pendukung, kunci PANDUAN.
-2. Sesudah sampel disetujui: `syarah/buku.json` (pengantar buku + peta 17 mabhats), lalu kerjakan berurutan dari Mabhats 0.
+1. **Tahap 0 selesai** (`PANDUAN.md` dikunci v1.0, `syarah/buku.json` tuntas, perbaikan baris ayat `<p class="ayb">` & daftar isi tunggal di `template.html`/`style.css`, kalibrasi `cek_mutu.py`).
+2. **Tahap 1 (berikutnya, pakai subagents paralel):** Jilid 1 — Mabhats 0, 1, 2, dan 3 (23 bahasan + 4 `mabhats.json`).
+3. **Tahap 2–4 (Jilid 1):** M04–M06 (sisa 23 bahasan), M07–M08 (35 bahasan), M09–M11 (29 bahasan).
+4. **Tahap 5–8 (Jilid 2):** M12 (23 bahasan), M13–M14 (sisa 35 bahasan), M15–M16 (15 bahasan), M17 (28 bahasan) + audit akhir 2 jilid.
 
 ## Keputusan yang sudah diambil
 
@@ -19,8 +21,9 @@ _Diperbarui build.py, 2026-12-04 15:08 WIB_
 - 2026-12-03: Sumber matan = export Syamilah dari Udox (cet. ke-3 Isa al-Babi al-Halabi, 2 juz, berhasyiyah az-Zarqani).
 - 2026-12-04: Pipeline mengikuti Ihya (kerangka → `ambil.py` → syarah per file → `cek_mutu.py` → `build.py`), disesuaikan: jenis ta'rif/khilaf/tarikh/syubhat/bayan; komponen wajib qayd/tarjih/syubhat/qiyas/naskh; pembanding al-Itqan & al-Burhan (OpenITI); ayat rasm Utsmani tervalidasi; popup hasyiyah & tokoh; latihan soal per mabhats.
 - 2026-12-04: **SVG harus kreatif, jangan flowchart melulu** (permintaan Udox): katalog `data-bentuk`, larangan kotak monoton, `alur` ≤ 20% per mabhats, bentuk tidak boleh berturut-turut sama.
-- 2026-12-04: Tema sementara **Nila Azhar + Tembaga**; 2 jilid HTML mengikuti 2 juz.
+- 2026-12-04: Tema **Nila Azhar + Tembaga**; 2 jilid HTML mengikuti 2 juz.
 - 2026-12-04: Pada sampel `05-002`, `jn` ditetapkan `bayan` (menaikkan dari tebakan `tarikh`) karena isinya menguraikan 7 faedah dan kaidah penerapan asbabun nuzul. Pada `14-005`, Syubhat Ketiga (yang di matan terdiri dari dua cabang besar: hukum *muthlaq* dan tiga kemustahilan hukum berteks abadi) dipecah menjadi dua kartu `.syubhat` agar terstruktur rapi sekaligus memenuhi 4 kartu `.syubhat`.
+- 2026-12-04: **Tahap 0 dikunci (v1.0)** atas persetujuan Udox: (a) kutipan ayat panjang (≥ 5 kata Arab) di penjelasan wajib baris tersendiri `<p class="ayb">` (ditegakkan di `cek_mutu.py` `[AYAT INLINE]`, `PANDUAN.md`, dan `AGENTS.md`); (b) sub daftar isi yang hanya memuat 1 bahasan tampil langsung tanpa sub-grup lipat (`template.html` + `style.css`); (c) regex `nsy` di `cek_mutu.py` tidak lagi menghitung judul pengantar jamak `شبهات` ketika sudah ada sub-judul syubhat bernomor; (d) `syarah/buku.json` selesai (`TOTAL ISSUES: 0`); (e) produksi penuh Tahap 1–8 memakai subagents paralel.
 
 ## Istilah baku
 
