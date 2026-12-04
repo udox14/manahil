@@ -19,6 +19,11 @@
     "w": "w. 1067 H",
     "ket": "<p>Ulama terkemuka dari anak benua India yang ahli dalam ilmu balaghah, kalam, dan tafsir. Catatan-catatan syarah (<em>hasyiyah</em>) beliau atas karya at-Taftazani seperti <em>al-Muthawwal</em> dan tafsir al-Baidhawi sangat luas dijadikan pegangan ulama muta'akhkhirin.</p>"
   },
+  "'Abdullah bin 'Amir bin Rabi'ah": {
+    "ar": "أبو محمد عبد الله بن عامر بن ربيعة العنزي العدوي",
+    "w": "w. 85 H",
+    "ket": "<p>Sahabat kecil (<em>shigharush shahabah</em>) asal Madinah, putra sahabat peserta Perang Badar 'Amir bin Rabi'ah dan Laila binti Abi Hatsmah (berbeda dari imam qira'at Syam 'Abdullah bin 'Amir al-Yahshubi, w. 118 H). Melalui kesaksian masa kecilnya dalam <em>Sunan Abi Dawud</em> diriwayatkan teguran tegas Nabi ﷺ kepada sang ibu agar menepati janji kurma kepada anaknya supaya tidak tercatat sebagai dusta.</p>"
+  },
   "'Abdullah bin 'Amr bin al-'Ash": {
     "ar": "عبد الله بن عمرو بن العاص القرشي السهمي",
     "w": "w. 65 H",
@@ -33,6 +38,11 @@
     "ar": "عبد الله بن الزبير بن العوام",
     "w": "w. 73 H",
     "ket": "<p>Sahabat mulia, anak Muhajirin pertama yang lahir di Madinah sesudah hijrah, sekaligus salah satu anggota panitia penyalinan mushaf 'Utsmani dan tokoh sahabat yang banyak meriwayatkan keterangan tafsir di Makkah.</p>"
+  },
+  "'Abdullah bin Mughaffal": {
+    "ar": "عبد الله بن مغفل المزني",
+    "w": "w. 57 H",
+    "ket": "<p>Sahabat mulia dari kabilah Muzainah, peserta Bai'at Ridhwan, dan salah seorang dari sepuluh sahabat yang diutus Khalifah 'Umar bin al-Khaththab ke Bashrah untuk mengajarkan fikih kepada penduduknya. Melalui jalurnya diriwayatkan hadits larangan menjadikan para sahabat sasaran celaan dalam <em>Sunan at-Tirmidzi</em> dan <em>Shahih Ibnu Hibban</em>.</p>"
   },
   "'Abdullah bin Ubay": {
     "ar": "عبد الله بن أبي بن سلول الخزرجي",
@@ -189,6 +199,11 @@
     "w": "w. 708 H",
     "ket": "<p>Ulama besar qira'at, tafsir, hadits, dan bahasa Arab dari Granada, Andalusia, guru Imam Abu Hayyan al-Andalusi. Karyanya <em>al-Burhan fi Tartib Suwar al-Qur'an</em> (kitab <em>munasabat</em>) banyak dinukil oleh az-Zarkasyi dan as-Suyuthi, termasuk penegasannya mengenai ijma' bahwa urutan ayat dalam surah bersifat <em>tauqifi</em>.</p>"
   },
+  "Abu Jahal": {
+    "ar": "أبو جهل عمرو بن هشام بن المغيرة المخزومي",
+    "w": "w. 2 H",
+    "ket": "<p>Pemuka Bani Makhzum di Makkah yang dikenal paling sengit memusuhi dan menyiksa kaum Muslimin sejak awal dakwah hingga tewas dalam Perang Badar. Dalam riwayat at-Tirmidzi dan al-Hakim yang melatarbelakangi QS. al-An'am 6:33, ia mengakui tidak mendustakan pribadi Muhammad ﷺ melainkan menolak ayat-ayat yang beliau bawa.</p>"
+  },
   "Abu Khuzaimah al-Anshari": {
     "ar": "أبو خزيمة بن أوس بن زيد الأنصاري (وقيل الحارث بن خزيمة)",
     "w": "abad ke-1 H",
@@ -273,6 +288,11 @@
     "ar": "أبو زيد قيس بن السكن الأنصاري الخزرجي",
     "w": "w. ±15 H",
     "ket": "<p>Sahabat mulia dari kalangan Anshar Bani 'Adi bin an-Najjar, paman dari jalur keluarga Anas bin Malik, sekaligus peserta Bai'at 'Aqabah dan Perang Badar. Namanya disebut dalam hadits shahih Anas sebagai salah satu dari empat penghafal Al-Qur'an dari suku Khazraj.</p>"
+  },
+  "Abu Zur'ah ar-Razi": {
+    "ar": "أبو زرعة عبيد الله بن عبد الكريم بن يزيد الرازي",
+    "w": "w. 264 H",
+    "ket": "<p>Imam besar ahli hadits dan kritikus perawi (<em>al-jarh wa at-ta'dil</em>) asal Rayy, murid Imam Ahmad bin Hanbal sekaligus guru Imam Muslim dan at-Tirmidzi. Kaidah terkenalnya dalam <em>al-Kifayah</em> karya al-Khathib al-Baghdadi menegaskan bahwa merendahkan sahabat hakikatnya berupaya menggugurkan saksi utama Al-Qur'an dan Sunnah.</p>"
   },
   "ad-Darimi": {
     "ar": "أبو محمد عبد الله بن عبد الرحمن الدارمي السمرقندي",
@@ -373,6 +393,11 @@
     "ar": "زين الدين عبد الرحيم بن الحسين العراقي",
     "w": "w. 806 H",
     "ket": "<p>Imam besar ilmu hadits dan fikih mazhab Syafi'i asal Kairo yang dijuluki penghafal hadits zamannya, guru utama Ibnu Hajar al-'Asqalani, serta penyusun nazham <em>Alfiyyah al-'Iraqi</em> dalam ilmu hadits. Karyanya <em>al-Mughni 'an Haml al-Asfar</em> (takhrij hadits-hadits <em>Ihya' 'Ulumiddin</em>) dinukil az-Zarqani pada hasyiyah untuk menjelaskan lemahnya sanad hadits <em>man 'amila bima 'alima</em>.</p>"
+  },
+  "al-Haitsami": {
+    "ar": "نور الدين علي بن أبي بكر الهيثمي الشافعي",
+    "w": "w. 807 H",
+    "ket": "<p>Imam besar ahli hadits bermazhab Syafi'i asal Mesir, murid terdekat sekaligus menantu al-Hafizh al-'Iraqi. Karyanya yang monumental, <em>Majma' az-Zawa'id wa Manba' al-Fawa'id</em>, menghimpun hadits-hadits tambahan di luar kitab enam induk beserta penilaian atas perawinya, termasuk komentarnya atas hadits pilihan sahabat riwayat al-Bazzar.</p>"
   },
   "al-Hajjaj bin Yusuf": {
     "ar": "الحجاج بن يوسف الثقفي",
@@ -614,6 +639,11 @@
     "w": "w. 93 H",
     "ket": "<p>Sahabat mulia dari kalangan Anshar yang berkhidmat mendampingi Rasulullah ﷺ selama sepuluh tahun di Madinah. Beliau termasuk perawi hadits terbanyak dan meriwayatkan hadits masyhur tentang masa dakwah Nabi ﷺ serta usia beliau.</p>"
   },
+  "Anas bin Mudrik": {
+    "ar": "أنس بن مدرك الخثعمي",
+    "w": "abad ke-1 H",
+    "ket": "<p>Penyair besar sekaligus pemuka kabilah Khats'am yang hidup pada masa Jahiliah hingga era awal Islam dan masyhur karena keberanian serta kefasihannya. Bait syairnya tentang lembu jantan yang dipukul saat lembu betina enggan minum dikutip az-Zarqani untuk menggambarkan ketegasan Khalifah 'Umar bin al-Khaththab terhadap para sahabat senior sebagai peringatan bagi masyarakat luas.</p>"
+  },
   "ar-Rummani": {
     "ar": "أبو الحسن علي بن عيسى الرماني",
     "w": "w. 384 H",
@@ -759,6 +789,11 @@
     "w": "w. 1367 H",
     "ket": "<p>Ulama besar Universitas al-Azhar asal Mesir yang mengajar bidang 'ulumul Qur'an dan ilmu hadits di Fakultas Ushuluddin. Kitabnya, <em>Manahil al-'Irfan fi 'Ulum al-Qur'an</em>, menjadi rujukan utama perkuliahan 'ulumul Qur'an modern karena gaya bahasanya yang runtut dan tanggap terhadap syubhat zamannya.</p>"
   },
+  "az-Zubair bin al-'Awwam": {
+    "ar": "الزبير بن العوام الأسدي القرشي",
+    "w": "w. 36 H",
+    "ket": "<p>Sahabat mulia, sepupu Nabi ﷺ sekaligus salah seorang dari sepuluh sahabat yang dijamin masuk surga dan dijuluki pembela setia (<em>Hawari</em>) Rasulullah ﷺ. Meskipun hampir tidak pernah berpisah dari Nabi ﷺ sejak memeluk Islam, beliau sangat sedikit meriwayatkan hadits karena rasa takutnya terhadap ancaman dusta atas nama Rasulullah ﷺ sebagaimana diriwayatkan putranya dalam <em>Shahih al-Bukhari</em>.</p>"
+  },
   "az-Zuhri": {
     "ar": "محمد بن مسلم بن شهاب الزهري",
     "w": "w. 124 H",
@@ -768,6 +803,11 @@
     "ar": "بدر الدين أبو محمد محمود بن أحمد العيني الحنفي",
     "w": "w. 855 H",
     "ket": "<p>Ulama besar hadits, fikih mazhab Hanafi, bahasa Arab, dan sejarawan terkemuka di Mesir yang pernah menjabat hakim agung (<em>Qadhi al-Qudhat</em>) Kairo. Karyanya yang monumental, <em>'Umdat al-Qari</em> (syarah <em>Shahih al-Bukhari</em>), banyak dinukil ulama sesudahnya termasuk az-Zarqani dalam merumuskan pendapat jumhur tentang batas kelupaan Nabi ﷺ.</p>"
+  },
+  "Basyir al-'Adawi": {
+    "ar": "بشير بن كعب العدوي البصري",
+    "w": "abad ke-1 H",
+    "ket": "<p>Tabi'in asal Bashrah yang banyak meriwayatkan hadits dari sejumlah sahabat di masanya. Kisahnya mendatangi Ibnu 'Abbas dalam <em>Muqaddimah Shahih Muslim</em> menjadi bukti sejarah paling awal munculnya budaya penyaringan sanad setelah terjadinya fitnah di tengah umat Islam.</p>"
   },
   "Bilal bin Rabah": {
     "ar": "بلال بن رباح الحبشي",
@@ -843,6 +883,11 @@
     "ar": "هنري ميلن إدواردز",
     "w": "w. 1885 M",
     "ket": "<p>Ilmuwan zoologi terkemuka Prancis abad ke-19 yang mengajar di Universitas Sorbonne dan menjabat dekan fakultas sains Paris. Pengamatannya tentang naluri serangga soliter seperti lebah kayu (<em>Xylocopa</em>) banyak dikutip para penulis Arab modern, termasuk az-Zarqani.</p>"
+  },
+  "Heraklius": {
+    "ar": "هرقل قيصر الروم",
+    "w": "w. 20 H / 641 M",
+    "ket": "<p>Kaisar Kekaisaran Romawi Timur (Bizantium) yang memerintah pada masa dakwah Rasulullah ﷺ di Madinah dan menerima surat dakwah beliau. Dalam hadits shahih <em>Muttafaq 'alaih</em> riwayat al-Bukhari dan Muslim, dialognya bersama Abu Sufyan bin Harb melahirkan kesaksian logis bahwa Nabi ﷺ yang tak pernah berdusta kepada manusia mustahil berdusta atas nama Allah.</p>"
   },
   "Hilal bin Umayyah": {
     "ar": "هلال بن أمية الواقفي الأنصاري",
@@ -983,6 +1028,11 @@
     "ar": "أبو حاتم محمد بن حبان البستي",
     "w": "w. 354 H",
     "ket": "<p>Imam besar ahli hadits, fikih, dan kritikus perawi asal Bust (Khurasan), pengarang <em>Shahih Ibnu Hibban</em> dan <em>ats-Tsiqat</em>. Penghimpunannya atas tiga puluh lima pendapat ulama tentang makna tujuh huruf Al-Qur'an banyak dikutip dalam <em>al-Burhan</em> dan <em>al-Itqan</em>.</p>"
+  },
+  "Ibnu Hisyam": {
+    "ar": "أبو محمد عبد الملك بن هشام الحميري المعافري",
+    "w": "w. 218 H",
+    "ket": "<p>Sejarawan, ahli bahasa Arab, dan pakar nasab terkemuka asal Bashrah yang lama menetap di Mesir. Karyanya yang monumental, <em>as-Sirah an-Nabawiyyah</em>—yang menyunting dan melestarikan karya Ibnu Ishaq—menjadi rujukan utama sejarah hidup Nabi ﷺ, termasuk kisah penawaran dakwah kepada kabilah Bani 'Amir bin Sha'sha'ah.</p>"
   },
   "Ibnu Ishaq": {
     "ar": "محمد بن إسحاق بن يسار المطلبي",
@@ -1538,6 +1588,11 @@
     "ar": "عمير بن سعيد النخعي الكوفي",
     "w": "abad ke-1 H",
     "ket": "<p>Tabi'in tepercaya asal Kufah dari kabilah an-Nakha' yang banyak meriwayatkan hadits dari 'Ali bin Abi Thalib dan 'Abdullah bin Mas'ud. Namanya tercatat dalam <em>Kitab al-Mashahif</em> karya Ibnu Abi Dawud sebagai perawi ucapan masyhur 'Ali yang membenarkan kebijakan Khalifah 'Utsman, meski pada sebagian cetakan modern salah cetak menjadi 'Umar bin Sa'id.</p>"
+  },
+  "'Umar bin 'Abdul 'Aziz": {
+    "ar": "عمر بن عبد العزيز بن مروان الأموي",
+    "w": "w. 101 H",
+    "ket": "<p>Khalifah kedelapan Dinasti Umayyah (99–101 H) yang masyhur karena keadilan, kezuhudan, dan keteguhannya menghidupkan sunnah sehingga sering dijuluki Khalifah Rasyid kelima, cicit Khalifah 'Umar bin al-Khaththab dari jalur ibunya. Pada awal abad kedua Hijriah, beliaulah yang memelopori instruksi resmi pembukuan hadits Nabi ﷺ melalui para ulama besar seperti Ibnu Syihab az-Zuhri.</p>"
   },
   "'Umar bin Abi Rabi'ah": {
     "ar": "عمر بن عبد الله بن أبي ربيعة المخزومي",
